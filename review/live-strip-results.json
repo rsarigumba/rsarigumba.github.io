@@ -1,0 +1,52 @@
+[
+  {
+    "name": "[live about] 200",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live strip] auto-glide",
+    "pass": true,
+    "detail": "73->76"
+  },
+  {
+    "name": "[live strip] image + copy + CTA",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live strip] no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live strip] pauses on hover",
+    "pass": true,
+    "detail": "76/76"
+  },
+  {
+    "name": "[live strip] drag works",
+    "pass": true,
+    "detail": "now=30"
+  },
+  {
+    "name": "[live strip] keyboard works",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live strip] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live strip] reduced motion static",
+    "pass": true,
+    "detail": "52/52"
+  },
+  {
+    "name": "[live strip 390] 4/3, min 245, no overflow",
+    "pass": true,
+    "detail": "{\"ratio\":\"4 / 3\",\"height\":245,\"overflow\":false}"
+  }
+]

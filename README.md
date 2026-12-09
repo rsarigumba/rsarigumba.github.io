@@ -30,4 +30,4 @@ Pages publishes `/docs` on `main`.
 
 ## Live
 
-Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `a579496`, verified with 115 local checks and 27 live checks covering route status, noindex, caveat-free copy with past-tense Dream Assurance framing, the Copilot authority case section, heading contrast, proof animations and the evidence lightbox, both workflow tabs, and responsive layout at 390-2560.
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `43c66c4`, verified with 115 local checks, 13 About split-wipe interaction checks, 27 live copy and route checks, and 10 live split-wipe checks covering auto-glide, hover pause, drag, keyboard control, reduced motion, 390px stacking, and zero overflow.
