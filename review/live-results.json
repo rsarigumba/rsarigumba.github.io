@@ -5,12 +5,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /] no forbidden strings",
-    "pass": true,
-    "detail": ""
-  },
-  {
-    "name": "[live /] noindex",
+    "name": "[live /] clean text",
     "pass": true,
     "detail": ""
   },
@@ -25,12 +20,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /work/] no forbidden strings",
-    "pass": true,
-    "detail": ""
-  },
-  {
-    "name": "[live /work/] noindex",
+    "name": "[live /work/] clean text",
     "pass": true,
     "detail": ""
   },
@@ -45,12 +35,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /work/dream-assurance/] no forbidden strings",
-    "pass": true,
-    "detail": ""
-  },
-  {
-    "name": "[live /work/dream-assurance/] noindex",
+    "name": "[live /work/dream-assurance/] clean text",
     "pass": true,
     "detail": ""
   },
@@ -65,12 +50,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /work/landing-pages/] no forbidden strings",
-    "pass": true,
-    "detail": ""
-  },
-  {
-    "name": "[live /work/landing-pages/] noindex",
+    "name": "[live /work/landing-pages/] clean text",
     "pass": true,
     "detail": ""
   },
@@ -85,12 +65,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /method/] no forbidden strings",
-    "pass": true,
-    "detail": ""
-  },
-  {
-    "name": "[live /method/] noindex",
+    "name": "[live /method/] clean text",
     "pass": true,
     "detail": ""
   },
@@ -105,12 +80,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /about/] no forbidden strings",
-    "pass": true,
-    "detail": ""
-  },
-  {
-    "name": "[live /about/] noindex",
+    "name": "[live /about/] clean text",
     "pass": true,
     "detail": ""
   },
@@ -120,29 +90,34 @@
     "detail": ""
   },
   {
-    "name": "[live home] proof + automation + stack",
+    "name": "[live home] ribbon + 4 cards + verify bars",
     "pass": true,
-    "detail": "{\"proof\":true,\"proofCards\":3,\"automation\":true,\"autoTabs\":1,\"stack\":true,\"ribbon\":\"685|291|6+\",\"chart\":true}"
+    "detail": "{\"ribbon\":\"1,033|237|6+\",\"cards\":4,\"bars\":4,\"vpShots\":[true,true,true,true],\"tabs\":[\"11-Viewport Visual QA\",\"Content Preflight\"],\"status\":\"Done · click any device pill to inspect\"}"
   },
   {
-    "name": "[live home] DA proof intact",
+    "name": "[live home] viewport captures load",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[live home] single DA workflow",
+    "name": "[live home] two workflows complete",
     "pass": true,
-    "detail": ""
+    "detail": "11-Viewport Visual QA,Content Preflight"
   },
   {
-    "name": "[live work] earlier client wins",
+    "name": "[live lightbox] opens with loaded GSC capture",
     "pass": true,
-    "detail": ""
+    "detail": "/images/proof-sources/gsc-ai-features.jpg"
   },
   {
-    "name": "[live about] DA-only strip",
+    "name": "[live work] updated 2026 spam-recovery card",
     "pass": true,
-    "detail": ""
+    "detail": "{\"year\":\"//2026\",\"title\":\"Rebounding from Google's September 2026 Spam Update to win commercial search and AI visibility\"}"
+  },
+  {
+    "name": "[live case] new narrative sections and 6 metrics",
+    "pass": true,
+    "detail": "{\"h1\":\"Rebounding from Google's September 2026 Spam Update to win commercial search and AI visibility\",\"sections\":5,\"metrics\":6,\"callout\":true}"
   },
   {
     "name": "[live] no console errors",
@@ -153,5 +128,60 @@
     "name": "[live 390] no overflow",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[live asset] gsc-ai-features.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] semrush-ai-visibility.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] semrush-seo-dashboard.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] clarity-cwv-overview.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] gsc-us-search.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] clarity-soa-snapshot.png",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] clarity-cited-pages.png",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] monitor.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] desktop.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] tablet.jpg",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live asset] mobile.jpg",
+    "pass": true,
+    "detail": "200"
   }
 ]
