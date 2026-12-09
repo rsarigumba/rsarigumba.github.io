@@ -1,0 +1,317 @@
+[
+  {
+    "name": "[hub] 200",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[hub] four cards with loaded previews",
+    "pass": true,
+    "detail": "[true,true,true,true]"
+  },
+  {
+    "name": "[hub] cards link to top-level routes",
+    "pass": true,
+    "detail": "/landing-pages/dream-assurance-about/,/landing-pages/dream-assurance-builders-risk-guide/,/landing-pages/dream-assurance-business-insurance/,/landing-pages/dream-assurance-bpp-guide/"
+  },
+  {
+    "name": "[hub] Insurance filter",
+    "pass": true,
+    "detail": "All04 | Insurance04"
+  },
+  {
+    "name": "[hub] nav points to /landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[hub] no forbidden strings / no dashes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[hub] noindex + no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[hub] Insurance filter shows all 4",
+    "pass": true,
+    "detail": "{\"visible\":4,\"count\":\"Showing 04 of 04\"}"
+  },
+  {
+    "name": "[dream-assurance-about] intent attr",
+    "pass": true,
+    "detail": "trust"
+  },
+  {
+    "name": "[dream-assurance-about] hero + 3 figures load",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[dream-assurance-about] top-level links",
+    "pass": true,
+    "detail": "/landing-pages/ -> /landing-pages/dream-assurance-builders-risk-guide/"
+  },
+  {
+    "name": "[dream-assurance-about] accent styling applied",
+    "pass": true,
+    "detail": "{\"num\":\"rgb(143, 97, 21)\",\"exec\":\"rgb(143, 97, 21)\",\"brief\":\"rgb(201, 151, 62)\",\"intro\":\"rgb(17, 17, 17)\",\"grid\":\"72px 72px\"}"
+  },
+  {
+    "name": "[dream-assurance-about] clean text + noindex + no overflow",
+    "pass": true,
+    "detail": "{\"forbidden\":[],\"noindex\":true,\"overflow\":false}"
+  },
+  {
+    "name": "[dream-assurance-builders-risk-guide] intent attr",
+    "pass": true,
+    "detail": "speed"
+  },
+  {
+    "name": "[dream-assurance-builders-risk-guide] hero + 3 figures load",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[dream-assurance-builders-risk-guide] top-level links",
+    "pass": true,
+    "detail": "/landing-pages/ -> /landing-pages/dream-assurance-business-insurance/"
+  },
+  {
+    "name": "[dream-assurance-builders-risk-guide] accent styling applied",
+    "pass": true,
+    "detail": "{\"num\":\"rgb(45, 138, 104)\",\"exec\":\"rgb(45, 138, 104)\",\"brief\":\"rgb(17, 17, 17)\",\"intro\":\"rgb(17, 17, 17)\",\"grid\":\"18px 18px\"}"
+  },
+  {
+    "name": "[dream-assurance-builders-risk-guide] clean text + noindex + no overflow",
+    "pass": true,
+    "detail": "{\"forbidden\":[],\"noindex\":true,\"overflow\":false}"
+  },
+  {
+    "name": "[dream-assurance-business-insurance] intent attr",
+    "pass": true,
+    "detail": "pillar"
+  },
+  {
+    "name": "[dream-assurance-business-insurance] hero + 3 figures load",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[dream-assurance-business-insurance] top-level links",
+    "pass": true,
+    "detail": "/landing-pages/ -> /landing-pages/dream-assurance-bpp-guide/"
+  },
+  {
+    "name": "[dream-assurance-business-insurance] accent styling applied",
+    "pass": true,
+    "detail": "{\"num\":\"rgb(200, 75, 49)\",\"exec\":\"rgb(200, 75, 49)\",\"brief\":\"rgb(17, 17, 17)\",\"intro\":\"rgb(17, 17, 17)\",\"grid\":\"72px 72px\"}"
+  },
+  {
+    "name": "[dream-assurance-business-insurance] clean text + noindex + no overflow",
+    "pass": true,
+    "detail": "{\"forbidden\":[],\"noindex\":true,\"overflow\":false}"
+  },
+  {
+    "name": "[dream-assurance-bpp-guide] intent attr",
+    "pass": true,
+    "detail": "editorial"
+  },
+  {
+    "name": "[dream-assurance-bpp-guide] hero + 3 figures load",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[dream-assurance-bpp-guide] top-level links",
+    "pass": true,
+    "detail": "/landing-pages/ -> /landing-pages/dream-assurance-about/"
+  },
+  {
+    "name": "[dream-assurance-bpp-guide] accent styling applied",
+    "pass": true,
+    "detail": "{\"num\":\"rgb(74, 120, 194)\",\"exec\":\"rgb(74, 120, 194)\",\"brief\":\"rgb(17, 17, 17)\",\"intro\":\"rgb(74, 120, 194)\",\"grid\":\"72px 72px\"}"
+  },
+  {
+    "name": "[dream-assurance-bpp-guide] clean text + noindex + no overflow",
+    "pass": true,
+    "detail": "{\"forbidden\":[],\"noindex\":true,\"overflow\":false}"
+  },
+  {
+    "name": "[links] nav Landing pages targets top-level hub on every route",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[links] zero internal anchors to the old hub path",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[links] every internal link returns 200 without 3xx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[legacy] /work/landing-pages/ redirects",
+    "pass": true,
+    "detail": "https://rsarigumba.github.io/landing-pages/"
+  },
+  {
+    "name": "[landing] no console errors",
+    "pass": true,
+    "detail": " :: "
+  },
+  {
+    "name": "[390] overflow /landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": ""
+  }
+]

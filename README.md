@@ -30,4 +30,4 @@ Pages publishes `/docs` on `main`.
 
 ## Live
 
-Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `43c66c4`, verified with 115 local checks, 13 About split-wipe interaction checks, 27 live copy and route checks, and 10 live split-wipe checks covering auto-glide, hover pause, drag, keyboard control, reduced motion, 390px stacking, and zero overflow.
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `7c7d64a`, verified with 115 full-site checks, 13 About split-wipe checks, 27 live copy checks, 10 live split-wipe checks, and a 63-check landing gallery suite run locally and live, including a sitewide internal-link audit confirming every internal hub link returns 200 with no 3xx hops.
