@@ -1250,3 +1250,45 @@ a.about-pages__card:focus-visible {
   }
 
 }
+
+/* Intent variants for the Dream Assurance builds */
+.lp-detail[data-intent="trust"] .lp-detail__meta {
+  box-shadow: inset 0 2px 0 var(--lp-accent);
+}
+
+.lp-detail[data-intent="trust"] .lp-brief {
+  border-top: 1px solid var(--lp-accent);
+  padding-top: 28px;
+}
+
+.lp-detail[data-intent="speed"] .lp-section__num,
+.lp-detail[data-intent="speed"] .lp-exec__num,
+.lp-detail[data-intent="speed"] .lp-outcome li::before {
+  color: var(--lp-accent);
+}
+
+.lp-detail[data-intent="speed"] .lp-detail__hero-bg::before {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.11) 1px, transparent 1px);
+  background-size: 18px 18px;
+  opacity: 0.9;
+}
+
+.lp-detail[data-intent="pillar"] .lp-section__num,
+.lp-detail[data-intent="pillar"] .lp-exec__num {
+  color: var(--lp-accent);
+}
+
+.lp-detail[data-intent="pillar"] .lp-browser {
+  box-shadow: 0 66px 132px -38px rgba(0, 0, 0, 0.82);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.lp-detail[data-intent="editorial"] .lp-section__num,
+.lp-detail[data-intent="editorial"] .lp-exec__num {
+  color: var(--lp-accent);
+}
+
+.lp-detail[data-intent="editorial"] .lp-intro > p {
+  border-left: 2px solid var(--lp-accent);
+  padding-left: 22px;
+}
