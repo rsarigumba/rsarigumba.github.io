@@ -51,10 +51,14 @@
 
 .site-nav__cta {
   margin-left: 6px;
+  min-height: 44px;
 }
 
 .site-nav__menu {
   display: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
   padding: 10px 14px;
   border-radius: var(--radius-pill);
   font-size: 13px;
@@ -90,7 +94,7 @@
   }
 
   .site-nav__menu {
-    display: inline-block;
+    display: inline-flex;
   }
 
   .site-nav__brand {
