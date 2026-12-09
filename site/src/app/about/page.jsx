@@ -1,5 +1,5 @@
 import StackGrid from "../../components/StackGrid";
-import AboutAutomationStrip from "../../components/AboutAutomationStrip";
+import AboutWorkflowStrip from "../../components/AboutWorkflowStrip";
 
 const ABOUT_DESCRIPTION = "Background and ways of working: 6+ years in SEO and digital content, with a Dream Assurance case study, page builds, and practical SEO, AEO, and GEO workflows.";
 
@@ -40,9 +40,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <div className="container">
-        <AboutAutomationStrip />
+      <AboutWorkflowStrip />
 
+      <div className="container">
         <h2 className="work-group-label">Tools</h2>
         <p className="win-card__desc" style={{ marginBottom: "18px" }}>The same stack I use across the case study. Tap a card to see how I use each one.</p>
         <StackGrid />

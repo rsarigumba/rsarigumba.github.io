@@ -1,0 +1,67 @@
+[
+  {
+    "name": "[about] 200",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[strip] auto-glide animates",
+    "pass": true,
+    "detail": "now=69->76 clip=inset(0px 24.3084% 0px 0px)"
+  },
+  {
+    "name": "[strip] image + markup present",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[strip] copy + CTA",
+    "pass": true,
+    "detail": "Drag divider or watch live wipe"
+  },
+  {
+    "name": "[strip] slider semantics",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[strip] grid + ratio",
+    "pass": true,
+    "detail": "cols=512.438px 601.562px"
+  },
+  {
+    "name": "[strip] pauses on hover",
+    "pass": true,
+    "detail": "76/76"
+  },
+  {
+    "name": "[strip] drag sets split near pointer",
+    "pass": true,
+    "detail": "now=72"
+  },
+  {
+    "name": "[strip] keyboard arrows move divider",
+    "pass": true,
+    "detail": "72->82"
+  },
+  {
+    "name": "[strip] keyboard left moves back",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[strip] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[strip] reduced motion static 52",
+    "pass": true,
+    "detail": "52/52"
+  },
+  {
+    "name": "[strip 390] single column, 4/3, min 245",
+    "pass": true,
+    "detail": "{\"ratio\":\"4 / 3\",\"minH\":\"245px\",\"cols\":\"304px\",\"overflow\":false,\"height\":245}"
+  }
+]
