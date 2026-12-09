@@ -366,11 +366,6 @@
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bento-card--wide { grid-template-columns: 1fr; gap: 24px; }
   .wf-stage { grid-template-columns: 1fr; padding: 28px; gap: 28px; }
-  .case-tile__summary { grid-template-columns: 1fr 1fr; gap: 14px; }
-  .case-tile__toggle { display: none; }
-  .case-tile__panel { grid-template-columns: 1fr; gap: 24px; }
-  .case-hero__meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
   .container { padding: 0 20px; }
@@ -393,10 +388,4 @@
   .wf-stage { padding: 20px; border-radius: 22px; }
   .vp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .citemet-cards { grid-template-columns: 1fr; }
-  .case-tile__summary { grid-template-columns: 1fr; gap: 10px; }
-  .case-hero { padding: 64px 0 56px; }
-  .case-hero__meta { grid-template-columns: 1fr; gap: 16px; }
-  .case-section { grid-template-columns: 1fr; gap: 20px; padding: 40px 0; }
-  .case-results { padding: 64px 0 76px; }
-  .metric-grid { grid-template-columns: 1fr; }
 }
