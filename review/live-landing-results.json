@@ -15,9 +15,9 @@
     "detail": "/landing-pages/dream-assurance-about/,/landing-pages/dream-assurance-builders-risk-guide/,/landing-pages/dream-assurance-business-insurance/,/landing-pages/dream-assurance-bpp-guide/"
   },
   {
-    "name": "[hub] Insurance filter",
+    "name": "[hub] category filters",
     "pass": true,
-    "detail": "All04 | Insurance04"
+    "detail": "All04 | Branding01 | Lead magnet01 | Service hub01 | Blog template01"
   },
   {
     "name": "[hub] nav points to /landing-pages/",
@@ -35,9 +35,24 @@
     "detail": ""
   },
   {
-    "name": "[hub] Insurance filter shows all 4",
+    "name": "[hub] Branding filter shows one build",
     "pass": true,
-    "detail": "{\"visible\":4,\"count\":\"Showing 04 of 04\"}"
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-about/\"],\"count\":\"Showing 01 of 04\"}"
+  },
+  {
+    "name": "[hub] Lead magnet filter shows one build",
+    "pass": true,
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-builders-risk-guide/\"],\"count\":\"Showing 01 of 04\"}"
+  },
+  {
+    "name": "[hub] Service hub filter shows one build",
+    "pass": true,
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-business-insurance/\"],\"count\":\"Showing 01 of 04\"}"
+  },
+  {
+    "name": "[hub] Blog template filter shows one build",
+    "pass": true,
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-bpp-guide/\"],\"count\":\"Showing 01 of 04\"}"
   },
   {
     "name": "[dream-assurance-about] intent attr",
