@@ -1,6 +1,6 @@
 import HeroSplit from "../components/HeroSplit";
 import ProofDashboard from "../components/ProofDashboard";
-import AutomationSection from "../components/AutomationSection";
+import WorkflowsSection from "../components/WorkflowsSection";
 import StackSection from "../components/StackSection";
 
 export default function Home() {
@@ -8,7 +8,7 @@ export default function Home() {
     <>
       <HeroSplit />
       <ProofDashboard />
-      <AutomationSection />
+      <WorkflowsSection />
       <StackSection />
     </>
   );

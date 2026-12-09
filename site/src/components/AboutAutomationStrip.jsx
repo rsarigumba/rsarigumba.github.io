@@ -1,21 +1,21 @@
 const STEPS = [
   {
     label: "Preflight",
-    metric: "4 → 82",
-    unit: "page types → QA artifacts",
-    desc: "Generates page previews, checks CTAs and related-query blocks, and tests responsive layouts at 390px, 1440px, and 3840px.",
+    metric: "7/7",
+    unit: "gates passed per page",
+    desc: "Checks licensing claims, 160-character answer openers, verbatim FAQPage JSON-LD, anchor naturalness, and zero-new-CSS Elementor markup.",
   },
   {
     label: "Viewports",
-    metric: "3",
-    unit: "screen widths checked",
-    desc: "Every preview renders at mobile, desktop, and ultra-wide widths so heading wraps, CTAs, and related blocks get reviewed before handoff.",
+    metric: "11",
+    unit: "screen widths swept",
+    desc: "Playwright sweeps 320px to 2560px for overflow, touch targets, header collisions, and CLS regressions before human sign-off.",
   },
   {
     label: "Site",
-    metric: "291",
-    unit: "pages in scope",
-    desc: "Runs against the live insurance site's templates, related queries, and phone CTAs so every preview matches production.",
+    metric: "237",
+    unit: "URLs updated since Nov 1",
+    desc: "Runs against the live commercial pages of a 36-state insurance agency, from industry hubs to high-intent service pages.",
   },
 ];
 
@@ -28,12 +28,12 @@ export default function AboutAutomationStrip() {
           Automate the repeatable work, keep the strategy human
         </h2>
         <p className="about-auto__lede">
-          I build Python and JavaScript workflows so every Dream Assurance page clears preflight before it hits the CMS.
-          Scripts handle the repetitive checks so I can focus on fact-checking claims, editing for brand voice, and
-          reviewing pages before they go live.
+          I build Python and Playwright workflows so every Dream Assurance page clears preflight and viewport QA before
+          it hits the CMS. Scripts handle the repetitive checks so I can focus on verifying sources, prioritizing
+          fixes, and reviewing pages before they go live.
         </p>
-        <a className="about-auto__cta" href="/#automation" data-automation-cta="about_strip">
-          See how the workflow runs <span aria-hidden="true">→</span>
+        <a className="about-auto__cta" href="/#workflows" data-automation-cta="about_strip">
+          See how the workflows run <span aria-hidden="true">→</span>
         </a>
       </div>
 

@@ -74,12 +74,14 @@ export default function CaseStudy({ data }) {
       <section className="case-section case-results">
         <div className="container">
           <span className="case-section__label">Results</span>
-          <h2>Measured outcomes</h2>
+          <h2>{data.resultsTitle || "Measured outcomes"}</h2>
+          {data.resultsSub ? <p className="case-results__sub">{data.resultsSub}</p> : null}
           <div className="metric-grid">
-            {data.metricCards.map(([value, label, source]) => (
+            {data.metricCards.map(([value, label, source, detail]) => (
               <div className="metric-card" key={label}>
                 <div className="metric-card__value">{value}</div>
                 <div className="metric-card__label">{label}</div>
+                {detail ? <p className="metric-card__detail">{detail}</p> : null}
                 <div className="metric-card__source">{source}</div>
               </div>
             ))}

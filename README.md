@@ -4,8 +4,8 @@ Second portfolio for the `rsarigumba` GitHub account. Dream Assurance focused, n
 
 ## What this site contains
 
-- Home: hero (SEO (GEO) Specialist), Dream Assurance proof dashboard (ribbon plus organic growth, AI Overview coverage, and AI Overview trend cards), single-workflow automation section (Dream Assurance content preflight), and tools stack
-- Case studies: single in-depth Dream Assurance case study (migration, answer-first content, JSON-LD, AI visibility) plus earlier client wins from First Page and iPrice Group
+- Home: hero (SEO (GEO) Specialist), Dream Assurance proof dashboard (1,033 / 237 / 6+ ribbon plus AI feature visibility, ranking tiers, organic growth and UX, and Copilot Share of Authority cards) with replayable animations and an evidence lightbox backed by seven primary-source captures, a two-workflow automation section (11-viewport visual QA and 7-gate content preflight), and the tools stack
+- Case studies: single in-depth Dream Assurance case study on the September 2026 spam-update recovery (237 updated URLs, automated QA, November 2026 Core Update results), plus earlier client wins from First Page and iPrice Group
 - Landing pages hub: present, intentionally empty ("builds in progress") until Dream Assurance page builds are added
 - Method page
 - About: bio, Dream Assurance-only automation strip, tools, contact (no experience section)
@@ -26,7 +26,7 @@ Pages publishes `/docs` on `main`.
 
 ## QA
 
-`review/` holds the 95-check Playwright gate results and screenshots (proof and automation kept DA-only, earlier client wins, responsive 390-2560, forbidden-string scans, metadata), plus the live-site validation set (`live-*`).
+`review/` holds the 101-check Playwright gate results and screenshots (proof animations and evidence lightbox, two-workflow tabs, spam-recovery case study, earlier client wins, responsive 390-2560, forbidden-string and dash scans), plus the live-site validation set (`live-*`).
 
 ## Live
 

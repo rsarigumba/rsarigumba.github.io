@@ -42,7 +42,7 @@ export default function CaseAccordion() {
               <div className="case-tile__detail">
                 <span className="case-pill">{item.pill}</span>
                 <h3>{item.title}</h3>
-                <p>{detail.lede}</p>
+                <p>{detail.cardBody || detail.lede}</p>
                 <ul>
                   {detail.metricCards.slice(0, 3).map(([value, label, source]) => (
                     <li key={label}><strong>{value}</strong> · {label} <span>({source})</span></li>

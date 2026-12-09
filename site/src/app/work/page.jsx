@@ -2,7 +2,7 @@ import CaseAccordion from "../../components/CaseAccordion";
 import WinCard from "../../components/WinCard";
 import { EARLIER_WINS } from "../../data/wins";
 
-const WORK_DESCRIPTION = "An in-depth Dream Assurance case study plus earlier client wins from First Page and iPrice Group, told with dated, source-labeled results.";
+const WORK_DESCRIPTION = "An in-depth Dream Assurance case study on the September 2026 spam-update recovery plus earlier client wins from First Page and iPrice Group, told with dated, source-labeled results.";
 
 export const metadata = {
   title: "Case study and client wins",
@@ -24,9 +24,9 @@ export default function WorkIndex() {
           <span className="eyebrow">Case study &amp; client wins</span>
           <h1 className="case-title">In-house results, plus earlier agency client wins</h1>
           <p className="case-lede">
-            An in-depth Dream Assurance case study covering site migration, redirects, answer-first content, JSON-LD
-            schema, and AI visibility, plus client wins from my First Page and iPrice Group roles, all with dated,
-            source-labeled results.
+            An in-depth Dream Assurance case study on the September 2026 spam-update recovery, commercial page
+            rebuilds, automated QA, and AI visibility, plus client wins from my First Page and iPrice Group roles, all
+            with dated, source-labeled results.
           </p>
         </div>
       </section>

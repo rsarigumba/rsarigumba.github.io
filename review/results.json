@@ -1,6 +1,6 @@
 [
   {
-    "name": "[/] loads 200",
+    "name": "[/] 200",
     "pass": true,
     "detail": "200"
   },
@@ -10,12 +10,12 @@
     "detail": ""
   },
   {
-    "name": "[/] no walkthrough links",
+    "name": "[/] noindex",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[/] no removed case links",
+    "name": "[/] no overflow",
     "pass": true,
     "detail": ""
   },
@@ -25,7 +25,7 @@
     "detail": ""
   },
   {
-    "name": "[/work/] loads 200",
+    "name": "[/work/] 200",
     "pass": true,
     "detail": "200"
   },
@@ -35,12 +35,12 @@
     "detail": ""
   },
   {
-    "name": "[/work/] no walkthrough links",
+    "name": "[/work/] noindex",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[/work/] no removed case links",
+    "name": "[/work/] no overflow",
     "pass": true,
     "detail": ""
   },
@@ -50,7 +50,7 @@
     "detail": ""
   },
   {
-    "name": "[/work/dream-assurance/] loads 200",
+    "name": "[/work/dream-assurance/] 200",
     "pass": true,
     "detail": "200"
   },
@@ -60,12 +60,12 @@
     "detail": ""
   },
   {
-    "name": "[/work/dream-assurance/] no walkthrough links",
+    "name": "[/work/dream-assurance/] noindex",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[/work/dream-assurance/] no removed case links",
+    "name": "[/work/dream-assurance/] no overflow",
     "pass": true,
     "detail": ""
   },
@@ -75,7 +75,7 @@
     "detail": ""
   },
   {
-    "name": "[/work/landing-pages/] loads 200",
+    "name": "[/work/landing-pages/] 200",
     "pass": true,
     "detail": "200"
   },
@@ -85,12 +85,12 @@
     "detail": ""
   },
   {
-    "name": "[/work/landing-pages/] no walkthrough links",
+    "name": "[/work/landing-pages/] noindex",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[/work/landing-pages/] no removed case links",
+    "name": "[/work/landing-pages/] no overflow",
     "pass": true,
     "detail": ""
   },
@@ -100,7 +100,7 @@
     "detail": ""
   },
   {
-    "name": "[/method/] loads 200",
+    "name": "[/method/] 200",
     "pass": true,
     "detail": "200"
   },
@@ -110,12 +110,12 @@
     "detail": ""
   },
   {
-    "name": "[/method/] no walkthrough links",
+    "name": "[/method/] noindex",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[/method/] no removed case links",
+    "name": "[/method/] no overflow",
     "pass": true,
     "detail": ""
   },
@@ -125,7 +125,7 @@
     "detail": ""
   },
   {
-    "name": "[/about/] loads 200",
+    "name": "[/about/] 200",
     "pass": true,
     "detail": "200"
   },
@@ -135,12 +135,12 @@
     "detail": ""
   },
   {
-    "name": "[/about/] no walkthrough links",
+    "name": "[/about/] noindex",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[/about/] no removed case links",
+    "name": "[/about/] no overflow",
     "pass": true,
     "detail": ""
   },
@@ -150,7 +150,7 @@
     "detail": ""
   },
   {
-    "name": "[/404.html] loads 200",
+    "name": "[/404.html] 200",
     "pass": true,
     "detail": "200"
   },
@@ -160,12 +160,12 @@
     "detail": ""
   },
   {
-    "name": "[/404.html] no walkthrough links",
+    "name": "[/404.html] noindex",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[/404.html] no removed case links",
+    "name": "[/404.html] no overflow",
     "pass": true,
     "detail": ""
   },
@@ -175,92 +175,122 @@
     "detail": ""
   },
   {
-    "name": "[home] default title (GEO)",
+    "name": "[proof] DA ribbon 1,033 / 237 / 6+",
     "pass": true,
-    "detail": "Reymart Sarigumba · SEO (GEO) Specialist"
+    "detail": "1,033|237|6+"
   },
   {
-    "name": "[home] nav without Walkthroughs",
-    "pass": true,
-    "detail": "Case studies,Landing pages,Method,About"
-  },
-  {
-    "name": "[home] hero CTAs updated",
+    "name": "[proof] 4 bento cards with 4 verify buttons",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[home] In-house KPI",
+    "name": "[proof] verify bars ready",
+    "pass": true,
+    "detail": "4"
+  },
+  {
+    "name": "[proof] charts at final state",
+    "pass": true,
+    "detail": "line=96% bar=324px soa=0px"
+  },
+  {
+    "name": "[lightbox ai] opens with 2 tabs and loads image",
+    "pass": true,
+    "detail": "[\"GSC AI Features\",\"Semrush AI Overview\"]"
+  },
+  {
+    "name": "[lightbox ai] tab 2 loads Semrush capture",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[home] proof and automation kept, teaser removed",
+    "name": "[lightbox ai] Escape closes",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[home] DA proof cards (2 + wide trend)",
+    "name": "[lightbox rankings] 275-KW table has 6 rows",
     "pass": true,
-    "detail": "cards=3 wide=1"
+    "detail": "rows=6"
   },
   {
-    "name": "[home] DA ribbon 685/291/6+",
-    "pass": true,
-    "detail": "685|291|6+"
-  },
-  {
-    "name": "[home] AI Overview chart rendered",
+    "name": "[lightbox rankings] backdrop closes",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[home] single DA automation workflow",
-    "pass": true,
-    "detail": "tabs=1 client=Dream Assurance"
-  },
-  {
-    "name": "[home] DA automation stats",
-    "pass": true,
-    "detail": "291|82|3|4"
-  },
-  {
-    "name": "[home] workflow run completes",
-    "pass": true,
-    "detail": "logs=4 status=Done · ready for human review"
-  },
-  {
-    "name": "[work] single DA accordion row",
-    "pass": true,
-    "detail": "rows=1"
-  },
-  {
-    "name": "[work] earlier client wins restored",
-    "pass": true,
-    "detail": "cards=8"
-  },
-  {
-    "name": "[work] win card reveals result visual",
+    "name": "[lightbox organic] Clarity CWV image loads",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[case] DA role full-time through Dec 2026",
+    "name": "[lightbox copilot] cited pages image loads",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[landing] empty state only",
+    "name": "[lightbox copilot] close button closes",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[about] automation strip kept, DA only",
+    "name": "[workflows] exactly two tabs",
     "pass": true,
-    "detail": "Dream Assurance|Dream Assurance|Dream Assurance"
+    "detail": "11-Viewport Visual QA,Content Preflight"
   },
   {
-    "name": "[about] no experience section / no Download CV",
+    "name": "[workflows] head says Two live workflows",
+    "pass": true,
+    "detail": "TWO LIVE WORKFLOWS PICK ONE TO SEE HOW IT RUNS"
+  },
+  {
+    "name": "[workflows] viewport sweep complete (reduced)",
+    "pass": true,
+    "detail": "[true,true,true,true]"
+  },
+  {
+    "name": "[workflows] device pill morphs frame",
+    "pass": true,
+    "detail": "{\"mode\":\"tablet\",\"label\":\"Tablet · 768px\"}"
+  },
+  {
+    "name": "[workflows] preflight numbered 01-07",
+    "pass": true,
+    "detail": "01,02,03,04,05,06,07"
+  },
+  {
+    "name": "[workflows] preflight complete (reduced)",
+    "pass": true,
+    "detail": "pass=7 logs=4"
+  },
+  {
+    "name": "[workflows] gate pill jumps to schema gate",
+    "pass": true,
+    "detail": "{\"file\":\"output/schema/restaurant-insurance-2026-12-03.json\",\"badge\":\"GATE 5/7 · PASS\"}"
+  },
+  {
+    "name": "[motion] count-ups settle and bars appear",
+    "pass": true,
+    "detail": "{\"bars\":4,\"count\":\"8,462 → 31,690\"}"
+  },
+  {
+    "name": "[motion] replay resets verify bars",
+    "pass": true,
+    "detail": "0"
+  },
+  {
+    "name": "[motion] replay restores bars",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[motion] workflow run animates",
+    "pass": true,
+    "detail": "{\"status\":\"Running automated checks...\",\"logs\":2}"
+  },
+  {
+    "name": "[motion] workflow run completes",
     "pass": true,
     "detail": ""
   },
