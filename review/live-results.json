@@ -1,0 +1,157 @@
+[
+  {
+    "name": "[live /] 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live /] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /] noindex",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /] no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/] 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live /work/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/] noindex",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/] no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/dream-assurance/] 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live /work/dream-assurance/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/dream-assurance/] noindex",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/dream-assurance/] no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/landing-pages/] 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live /work/landing-pages/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/landing-pages/] noindex",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /work/landing-pages/] no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /method/] 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live /method/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /method/] noindex",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /method/] no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /about/] 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[live /about/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /about/] noindex",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live /about/] no overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live home] proof + automation + stack",
+    "pass": true,
+    "detail": "{\"proof\":true,\"proofCards\":3,\"automation\":true,\"autoTabs\":1,\"stack\":true,\"ribbon\":\"685|291|6+\",\"chart\":true}"
+  },
+  {
+    "name": "[live home] DA proof intact",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live home] single DA workflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live work] earlier client wins",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live about] DA-only strip",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[live 390] no overflow",
+    "pass": true,
+    "detail": ""
+  }
+]

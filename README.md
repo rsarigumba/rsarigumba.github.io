@@ -26,6 +26,8 @@ Pages publishes `/docs` on `main`.
 
 ## QA
 
-`review/` holds the 95-check Playwright gate results and screenshots (proof and automation kept DA-only, earlier client wins, responsive 390-2560, forbidden-string scans, metadata).
+`review/` holds the 95-check Playwright gate results and screenshots (proof and automation kept DA-only, earlier client wins, responsive 390-2560, forbidden-string scans, metadata), plus the live-site validation set (`live-*`).
 
-Deploy pending: create repo `rsarigumba.github.io`, authenticate `gh` as `rsarigumba`, push `main`, set Pages source to `main /docs`.
+## Live
+
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Live validation: 31/31 checks passed, including route status, noindex, single DA workflow, DA proof ribbon, earlier client wins, and zero console errors.
