@@ -30,4 +30,4 @@ Pages publishes `/docs` on `main`.
 
 ## Live
 
-Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Proof dashboard upgrade build: `c3f3810`, verified with 101 local checks and 37 live checks covering route status, noindex, proof animations and replay, all four evidence lightbox tabs, both workflow tabs and their run sequences, the spam-recovery case study, zero forbidden strings, zero dashes, and zero console errors.
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `8e6c196` (proof upgrade feature commit `c3f3810`), verified with 101 local checks and 37 live checks covering route status, noindex, proof animations and replay, all four evidence lightbox tabs, both workflow tabs and their run sequences, the spam-recovery case study, zero forbidden strings, zero dashes, and zero console errors.
