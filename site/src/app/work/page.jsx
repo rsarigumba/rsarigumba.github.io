@@ -2,18 +2,18 @@ import CaseAccordion from "../../components/CaseAccordion";
 import WinCard from "../../components/WinCard";
 import { EARLIER_WINS } from "../../data/wins";
 
-const WORK_DESCRIPTION = "An in-depth Dream Assurance case study covering a 2025 site migration, answer-first content, JSON-LD schema, and AI visibility measurement, plus earlier client wins from First Page and iPrice Group.";
+const WORK_DESCRIPTION = "An in-depth Dream Assurance case study plus earlier client wins from First Page and iPrice Group, told with dated, source-labeled results.";
 
 export const metadata = {
-  title: "Case study",
+  title: "Case study and client wins",
   description: WORK_DESCRIPTION,
   openGraph: {
-    title: "Dream Assurance case study",
+    title: "Dream Assurance case study and client wins",
     description: WORK_DESCRIPTION,
     type: "website",
     siteName: "Reymart Sarigumba",
   },
-  twitter: { card: "summary", title: "Dream Assurance case study", description: WORK_DESCRIPTION },
+  twitter: { card: "summary", title: "Dream Assurance case study and client wins", description: WORK_DESCRIPTION },
 };
 
 export default function WorkIndex() {
@@ -21,11 +21,12 @@ export default function WorkIndex() {
     <>
       <section className="work-hero">
         <div className="container">
-          <span className="eyebrow">Case study</span>
-          <h1 className="case-title">Dream Assurance, rebuilt for search</h1>
+          <span className="eyebrow">Case study &amp; client wins</span>
+          <h1 className="case-title">Dream Assurance, plus First Page agency wins</h1>
           <p className="case-lede">
-            An in-house engagement covering site migration, redirects, answer-first content, JSON-LD schema, and
-            AI visibility measurement, told with dated, source-labeled results.
+            An in-depth Dream Assurance case study covering site migration, redirects, answer-first content, JSON-LD
+            schema, and AI visibility, plus client wins from my First Page and iPrice Group roles, all with dated,
+            source-labeled results.
           </p>
         </div>
       </section>
