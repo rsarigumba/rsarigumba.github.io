@@ -1,4 +1,4 @@
-export const LANDING_FILTERS = ["All", "Insurance"];
+export const LANDING_FILTERS = ["All", "Branding", "Lead magnet", "Service hub", "Blog template"];
 
 export const LANDING_PAGES = [
   {

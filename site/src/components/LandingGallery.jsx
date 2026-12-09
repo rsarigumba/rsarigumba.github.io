@@ -5,14 +5,14 @@ import { LANDING_FILTERS, LANDING_PAGES } from "../data/landingPages";
 
 export default function LandingGallery() {
   const [filter, setFilter] = useState("All");
-  const visible = LANDING_PAGES.filter((page) => filter === "All" || page.sectorGroup === filter);
+  const visible = LANDING_PAGES.filter((page) => filter === "All" || (page.chip || page.sectorGroup) === filter);
 
   return (
     <>
       <div className="lp-filter">
-        <div className="lp-filter__buttons" role="group" aria-label="Filter landing pages by sector">
+        <div className="lp-filter__buttons" role="group" aria-label="Filter landing pages by category">
           {LANDING_FILTERS.map((item) => {
-            const count = item === "All" ? LANDING_PAGES.length : LANDING_PAGES.filter((page) => page.sectorGroup === item).length;
+            const count = item === "All" ? LANDING_PAGES.length : LANDING_PAGES.filter((page) => (page.chip || page.sectorGroup) === item).length;
             return (
               <button
                 key={item}
@@ -40,7 +40,7 @@ export default function LandingGallery() {
             href={`/landing-pages/${page.slug}/`}
             key={page.slug}
             data-sector={page.sectorGroup}
-            hidden={filter !== "All" && page.sectorGroup !== filter}
+            hidden={filter !== "All" && (page.chip || page.sectorGroup) !== filter}
             aria-label={`${page.client}: ${page.title}`}
           >
             <span className="lp-card__media">

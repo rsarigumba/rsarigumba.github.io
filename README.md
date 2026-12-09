@@ -26,8 +26,8 @@ Pages publishes `/docs` on `main`.
 
 ## QA
 
-`review/` holds the 115-check Playwright gate results, the 13-check About split-wipe interaction suite, the 63-check landing gallery suite (including a no-3xx internal link audit), and screenshots (proof animations and evidence lightbox, two-workflow tabs, spam-recovery case study, earlier client wins, responsive 390-2560, forbidden-string and dash scans), plus the live-site validation set (`live-*`).
+`review/` holds the 115-check Playwright gate results, the 13-check About split-wipe interaction suite, the 66-check landing gallery suite (including a no-3xx internal link audit), and screenshots (proof animations and evidence lightbox, two-workflow tabs, spam-recovery case study, earlier client wins, responsive 390-2560, forbidden-string and dash scans), plus the live-site validation set (`live-*`).
 
 ## Live
 
-Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `7c7d64a`, verified with 115 full-site checks, 13 About split-wipe checks, 27 live copy checks, 10 live split-wipe checks, and a 63-check landing gallery suite run locally and live, including a sitewide internal-link audit confirming every internal hub link returns 200 with no 3xx hops.
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `7c7d64a`, verified with 115 full-site checks, 13 About split-wipe checks, 27 live copy checks, 10 live split-wipe checks, and a 66-check landing gallery suite run locally and live, including a sitewide internal-link audit confirming every internal hub link returns 200 with no 3xx hops.
