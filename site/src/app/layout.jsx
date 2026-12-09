@@ -7,6 +7,7 @@ import "../styles/charts.css";
 import "../styles/stack.css";
 import "../styles/home-v2.css";
 import "../styles/landing-pages.css";
+import "../styles/automation.css";
 import SiteNav from "../components/SiteNav";
 import ClientEffects from "../components/ClientEffects";
 

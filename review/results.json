@@ -195,9 +195,39 @@
     "detail": ""
   },
   {
-    "name": "[home] RC sections removed",
+    "name": "[home] proof and automation kept, teaser removed",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[home] DA proof cards (2 + wide trend)",
+    "pass": true,
+    "detail": "cards=3 wide=1"
+  },
+  {
+    "name": "[home] DA ribbon 685/291/6+",
+    "pass": true,
+    "detail": "685|291|6+"
+  },
+  {
+    "name": "[home] AI Overview chart rendered",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[home] single DA automation workflow",
+    "pass": true,
+    "detail": "tabs=1 client=Dream Assurance"
+  },
+  {
+    "name": "[home] DA automation stats",
+    "pass": true,
+    "detail": "291|82|3|4"
+  },
+  {
+    "name": "[home] workflow run completes",
+    "pass": true,
+    "detail": "logs=4 status=Done · ready for human review"
   },
   {
     "name": "[work] single DA accordion row",
@@ -205,9 +235,9 @@
     "detail": "rows=1"
   },
   {
-    "name": "[work] wins grid removed",
+    "name": "[work] earlier role cards restored",
     "pass": true,
-    "detail": ""
+    "detail": "cards=3"
   },
   {
     "name": "[case] DA role full-time through Dec 2026",
@@ -220,12 +250,12 @@
     "detail": ""
   },
   {
-    "name": "[about] no experience / strips / builds",
+    "name": "[about] automation strip kept, DA only",
     "pass": true,
-    "detail": ""
+    "detail": "Dream Assurance|Dream Assurance|Dream Assurance"
   },
   {
-    "name": "[about] no Download CV",
+    "name": "[about] no experience section / no Download CV",
     "pass": true,
     "detail": ""
   },

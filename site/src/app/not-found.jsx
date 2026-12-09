@@ -1,16 +1,16 @@
 export const metadata = {
   title: "Page not found",
-  description: "That page doesn't exist in the index. Head back to the case studies, walkthroughs, or the home page.",
+  description: "That page doesn't exist in the index. Head back to the case study, method, or the home page.",
   openGraph: {
     title: "Page not found",
-    description: "That page doesn't exist in the index. Head back to the case studies, walkthroughs, or the home page.",
+    description: "That page doesn't exist in the index. Head back to the case study, method, or the home page.",
     type: "website",
     siteName: "Reymart Sarigumba",
   },
   twitter: {
     card: "summary",
     title: "Page not found",
-    description: "That page doesn't exist in the index. Head back to the case studies, walkthroughs, or the home page.",
+    description: "That page doesn't exist in the index. Head back to the case study, method, or the home page.",
   },
   robots: { index: false, follow: false, nocache: true },
 };
