@@ -101,13 +101,13 @@ export const LANDING_PAGES = [
     index: "02",
     intentVariant: "speed",
     client: "Dream Assurance",
-    title: "Builder's Risk Guide: speed-first blog and resource template",
+    title: "Builder's Risk Guide: page-speed-first blog and resource template",
     shortTitle: "Builder's Risk Guide Template",
     sector: "Commercial insurance",
     sectorGroup: "Insurance",
     pageType: "Resource & blog template",
     summary:
-      "A speed-first editorial resource and blog template built for Dream Assurance, stripping heavy page-builder bloat to hit strong PageSpeed Insights scores while capturing Builder's Risk checklist leads.",
+      "A page-speed-first editorial resource and blog template built for Dream Assurance, stripping heavy page-builder bloat to hit strong PageSpeed Insights scores while capturing Builder's Risk checklist leads.",
     intro:
       "Dream Assurance needed a reusable resource and blog template that loaded fast on mobile without fighting Elementor's nested wrappers and script overhead. Using the Builder's Risk Proof-of-Coverage Guide as the flagship build, I engineered a lean semantic HTML and scoped CSS template tuned for PageSpeed Insights, pairing an eager high-priority lead layout and inline lead form with zero-JavaScript accordions and inline SVG icons.",
     challenge:
