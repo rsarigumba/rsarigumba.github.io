@@ -343,7 +343,7 @@ export default function WorkflowsSection() {
                           <div className={`pf-slide${pf.gate === idx ? " is-active" : ""}`} key={gate.num} dangerouslySetInnerHTML={{ __html: gate.body }} />
                         ))}
                       </div>
-                      <div key={`scan-${pf.scan}`} className={pf.scan && !pf.pass ? "vp-scanline is-scanning" : "vp-scanline"} />
+                      <div key={`scan-${pf.scan}`} className={pf.scan ? "vp-scanline is-scanning" : "vp-scanline"} />
                     </div>
                     <div className="pf-pills">
                       {WORKFLOWS.preflight.gates.map((gate, idx) => (
