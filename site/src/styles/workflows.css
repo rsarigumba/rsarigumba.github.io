@@ -450,3 +450,12 @@ body.is-mobile-preview .pf-canvas { height: 310px; }
   .case-results { padding: 64px 0 76px; }
   .metric-grid { grid-template-columns: 1fr; }
 }
+
+@media (max-width: 420px) {
+  .workflows .human-pill {
+    white-space: normal;
+    max-width: 100%;
+    line-height: 1.45;
+    text-align: left;
+  }
+}
