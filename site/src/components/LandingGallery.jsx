@@ -50,7 +50,7 @@ export default function LandingGallery() {
                 loading="eager"
                 decoding="async"
               />
-              <span className="lp-card__sector">{page.sectorGroup}</span>
+              <span className="lp-card__sector">{page.chip || page.sectorGroup}</span>
             </span>
             <span className="lp-card__footer">
               <span className="lp-card__copy">
