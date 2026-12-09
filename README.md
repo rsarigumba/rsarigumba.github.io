@@ -30,4 +30,4 @@ Pages publishes `/docs` on `main`.
 
 ## Live
 
-Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `8e6c196` (proof upgrade feature commit `c3f3810`), verified with 101 local checks and 37 live checks covering route status, noindex, proof animations and replay, all four evidence lightbox tabs, both workflow tabs and their run sequences, the spam-recovery case study, zero forbidden strings, zero dashes, and zero console errors.
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `a579496`, verified with 115 local checks and 27 live checks covering route status, noindex, caveat-free copy with past-tense Dream Assurance framing, the Copilot authority case section, heading contrast, proof animations and the evidence lightbox, both workflow tabs, and responsive layout at 390-2560.

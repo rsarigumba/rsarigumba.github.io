@@ -5,7 +5,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /] clean text",
+    "name": "[live /] no caveats or third-party names",
     "pass": true,
     "detail": ""
   },
@@ -20,7 +20,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /work/] clean text",
+    "name": "[live /work/] no caveats or third-party names",
     "pass": true,
     "detail": ""
   },
@@ -35,7 +35,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /work/dream-assurance/] clean text",
+    "name": "[live /work/dream-assurance/] no caveats or third-party names",
     "pass": true,
     "detail": ""
   },
@@ -50,7 +50,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /work/landing-pages/] clean text",
+    "name": "[live /work/landing-pages/] no caveats or third-party names",
     "pass": true,
     "detail": ""
   },
@@ -65,7 +65,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /method/] clean text",
+    "name": "[live /method/] no caveats or third-party names",
     "pass": true,
     "detail": ""
   },
@@ -80,7 +80,7 @@
     "detail": "200"
   },
   {
-    "name": "[live /about/] clean text",
+    "name": "[live /about/] no caveats or third-party names",
     "pass": true,
     "detail": ""
   },
@@ -90,34 +90,39 @@
     "detail": ""
   },
   {
-    "name": "[live home] ribbon + 4 cards + verify bars",
-    "pass": true,
-    "detail": "{\"ribbon\":\"1,033|237|6+\",\"cards\":4,\"bars\":4,\"vpShots\":[true,true,true,true],\"tabs\":[\"11-Viewport Visual QA\",\"Content Preflight\"],\"status\":\"Done · click any device pill to inspect\"}"
-  },
-  {
-    "name": "[live home] viewport captures load",
+    "name": "[live proof] verified-primary-sources subtitle",
     "pass": true,
     "detail": ""
   },
   {
-    "name": "[live home] two workflows complete",
+    "name": "[live proof] card 4 caveat removed",
     "pass": true,
-    "detail": "11-Viewport Visual QA,Content Preflight"
+    "detail": ""
   },
   {
-    "name": "[live lightbox] opens with loaded GSC capture",
+    "name": "[live workflows] built and ran",
     "pass": true,
-    "detail": "/images/proof-sources/gsc-ai-features.jpg"
+    "detail": ""
   },
   {
-    "name": "[live work] updated 2026 spam-recovery card",
+    "name": "[live stack] heading exists",
     "pass": true,
-    "detail": "{\"year\":\"//2026\",\"title\":\"Rebounding from Google's September 2026 Spam Update to win commercial search and AI visibility\"}"
+    "detail": "{\"text\":\"Tools I actually use\",\"color\":\"rgb(17, 17, 17)\"}"
   },
   {
-    "name": "[live case] new narrative sections and 6 metrics",
+    "name": "[live work] past-tense card body",
     "pass": true,
-    "detail": "{\"h1\":\"Rebounding from Google's September 2026 Spam Update to win commercial search and AI visibility\",\"sections\":5,\"metrics\":6,\"callout\":true}"
+    "detail": ""
+  },
+  {
+    "name": "[live case] section 04 Copilot authority",
+    "pass": true,
+    "detail": "Struggling after the September 2026 Spam Update against national carriers and shifting AI answers | Commercial page rebuilds paired with automated QA and AI tracking | Three independent analytics platforms confirmed the same lift | Winning non-branded authority across Microsoft Copilot | Six evidence-backed wins across SEO, AEO, GEO, and UX"
+  },
+  {
+    "name": "[live case] headings legible",
+    "pass": true,
+    "detail": "[]"
   },
   {
     "name": "[live] no console errors",
@@ -128,60 +133,5 @@
     "name": "[live 390] no overflow",
     "pass": true,
     "detail": ""
-  },
-  {
-    "name": "[live asset] gsc-ai-features.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] semrush-ai-visibility.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] semrush-seo-dashboard.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] clarity-cwv-overview.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] gsc-us-search.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] clarity-soa-snapshot.png",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] clarity-cited-pages.png",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] monitor.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] desktop.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] tablet.jpg",
-    "pass": true,
-    "detail": "200"
-  },
-  {
-    "name": "[live asset] mobile.jpg",
-    "pass": true,
-    "detail": "200"
   }
 ]
