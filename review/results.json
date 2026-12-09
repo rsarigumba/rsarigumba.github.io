@@ -235,9 +235,14 @@
     "detail": "rows=1"
   },
   {
-    "name": "[work] earlier role cards restored",
+    "name": "[work] earlier client wins restored",
     "pass": true,
-    "detail": "cards=3"
+    "detail": "cards=8"
+  },
+  {
+    "name": "[work] win card reveals result visual",
+    "pass": true,
+    "detail": ""
   },
   {
     "name": "[case] DA role full-time through Dec 2026",

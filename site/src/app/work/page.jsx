@@ -1,27 +1,8 @@
 import CaseAccordion from "../../components/CaseAccordion";
+import WinCard from "../../components/WinCard";
+import { EARLIER_WINS } from "../../data/wins";
 
-const WORK_DESCRIPTION = "An in-depth Dream Assurance case study covering a 2025 site migration, answer-first content, JSON-LD schema, and AI visibility measurement, plus earlier SEO and content roles.";
-
-const EARLIER_ROLES = [
-  {
-    role: "SEO & SGE Specialist",
-    company: "First Page",
-    period: "2022 - 2023",
-    detail: "Ran technical SEO audits, keyword research, content optimization, schema markup, and SERP-feature updates for client sites across APAC.",
-  },
-  {
-    role: "SEO Specialist / Media Buyer",
-    company: "INITIA Group",
-    period: "2020 - 2022",
-    detail: "Managed local, on-page, and off-page SEO alongside paid media campaigns for ecommerce and local service brands.",
-  },
-  {
-    role: "Content Strategist / Senior SEO Content Writer",
-    company: "iPrice Group",
-    period: "2017 - 2020",
-    detail: "Wrote and optimized short- and long-form SEO content across product landing pages and editorial blogs.",
-  },
-];
+const WORK_DESCRIPTION = "An in-depth Dream Assurance case study covering a 2025 site migration, answer-first content, JSON-LD schema, and AI visibility measurement, plus earlier client wins from First Page and iPrice Group.";
 
 export const metadata = {
   title: "Case study",
@@ -52,15 +33,10 @@ export default function WorkIndex() {
       <div className="container container--full work-index__body">
         <CaseAccordion />
 
-        <h2 className="work-group-label">Earlier roles</h2>
-        <p className="work-group-note">SEO and content roles before Dream Assurance, across agency and in-house teams in APAC.</p>
+        <h2 className="work-group-label">Earlier client wins</h2>
         <div className="win-grid">
-          {EARLIER_ROLES.map((item) => (
-            <div className="win-card" key={item.company}>
-              <div className="win-card__client">{item.role}</div>
-              <div className="win-card__meta" style={{ marginTop: "8px" }}>{item.company} · {item.period}</div>
-              <div className="win-card__desc" style={{ marginTop: "12px" }}>{item.detail}</div>
-            </div>
+          {EARLIER_WINS.map((item) => (
+            <WinCard item={item} key={item.client} />
           ))}
         </div>
       </div>
