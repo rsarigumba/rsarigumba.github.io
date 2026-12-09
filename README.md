@@ -30,4 +30,4 @@ Pages publishes `/docs` on `main`.
 
 ## Live
 
-Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `7c7d64a`, verified with 115 full-site checks, 13 About split-wipe checks, 27 live copy checks, 10 live split-wipe checks, and a 66-check landing gallery suite run locally and live, including a sitewide internal-link audit confirming every internal hub link returns 200 with no 3xx hops.
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `010c8e6`. Final device QA passed 165/165 viewport checks (15 devices, 320px to 3440px, every route) and 42/42 interaction checks (mobile menu, hub filters, proof modal, workflow runs, legacy redirect, large-screen containment, heading contrast), alongside the 115-check site suite, 13-check About split-wipe suite, and 66-check landing gallery suite with a no-3xx internal link audit.

@@ -1,0 +1,827 @@
+[
+  {
+    "name": "iPhone SE (1st) 320x568 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (1st) 320x568 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":320,\"cw\":320,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Galaxy S8 360x740 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":360,\"cw\":360,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone SE (2nd) 375x667 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":375,\"cw\":375,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 12/13 390x844 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":390,\"cw\":390,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Pixel 7 393x851 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":393,\"cw\":393,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 11 Pro Max 414x896 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":414,\"cw\":414,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPhone 15 Pro Max 430x932 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":430,\"cw\":430,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Mini 768x1024 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":768,\"cw\":768,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad Pro 11 834x1194 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":834,\"cw\":834,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "iPad landscape 1024x768 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1024,\"cw\":1024,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Laptop 1280 1280x800 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1280,\"cw\":1280,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1440 1440x900 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1440,\"cw\":1440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Desktop 1920 1920x1080 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":1920,\"cw\":1920,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "QHD 2560 2560x1440 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":2560,\"cw\":2560,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /work/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /work/dream-assurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /landing-pages/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /landing-pages/dream-assurance-about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /landing-pages/dream-assurance-builders-risk-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /landing-pages/dream-assurance-business-insurance/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /landing-pages/dream-assurance-bpp-guide/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /method/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /about/",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  },
+  {
+    "name": "Ultrawide 3440 3440x1440 /404.html",
+    "pass": true,
+    "detail": "{\"status\":200,\"overflow\":false,\"sw\":3440,\"cw\":3440,\"marker\":true,\"errors\":[],\"badAssets\":[]}"
+  }
+]
