@@ -28,9 +28,9 @@ export default function AboutAutomationStrip() {
           Automate the repeatable work, keep the strategy human
         </h2>
         <p className="about-auto__lede">
-          I build Python and Playwright workflows so every Dream Assurance page clears preflight and viewport QA before
-          it hits the CMS. Scripts handle the repetitive checks so I can focus on verifying sources, prioritizing
-          fixes, and reviewing pages before they go live.
+          I built Python and Playwright workflows so every Dream Assurance page cleared preflight and viewport QA before
+          it hit the CMS. Scripts handled the repetitive checks so I could focus on verifying sources, prioritizing
+          fixes, and reviewing pages before they went live.
         </p>
         <a className="about-auto__cta" href="/#workflows" data-automation-cta="about_strip">
           See how the workflows run <span aria-hidden="true">→</span>

@@ -217,7 +217,7 @@ export default function WorkflowsSection() {
 
         <div className="workflows__intro-row">
           <p className="workflows__sub">
-            I automate the repetitive parts of SEO, GEO, and front-end QA so I can spend more time on strategy: verifying sources, prioritizing fixes, and reviewing every page before it goes live. Here are two live workflows I built and run for Dream Assurance.
+            I automate the repetitive parts of SEO, GEO, and front-end QA so I can spend more time on strategy: verifying sources, prioritizing fixes, and reviewing every page before it goes live. Here are two live workflows I built and ran for Dream Assurance.
           </p>
           <div className="human-pill">
             <span className="human-pill__dot" />

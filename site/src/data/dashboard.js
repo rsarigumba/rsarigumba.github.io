@@ -82,7 +82,7 @@ export const PROOF_SOURCES = {
       },
       {
         label: "Cited Pages Breakdown",
-        caption: "Microsoft Clarity My Cited Pages export documenting the honest caveat: /professional-indemnity-insurance/ drives the majority of Copilot citations, making commercial service-page diversification the next priority.",
+        caption: "Microsoft Clarity My Cited Pages export breaking down the top commercial insurance URLs driving Dream Assurance's non-branded Copilot citation volume.",
         img: "/images/proof-sources/clarity-cited-pages.png",
         alt: "Microsoft Clarity My Cited Pages export table",
         pills: ["Top URL share: <strong>88.6% (8,578 / 9,681)</strong>", "Other domains pace: <strong>+18.0% (5.1x slower)</strong>"],

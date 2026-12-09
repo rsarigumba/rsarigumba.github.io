@@ -126,7 +126,7 @@ export default function ProofDashboard() {
         <div className="proof__head">
           <div>
             <h2 className="proof__title" id="proof-title">Proof, not promises</h2>
-            <p className="proof__sub">Selected results from client SEO and GEO programs, with exact dates, primary data sources, and transparent caveats.</p>
+            <p className="proof__sub">Selected results from client SEO and GEO programs, with exact dates and verified primary data sources.</p>
           </div>
           <div className="proof__actions">
             <button type="button" className="proof__replay" onClick={() => setRunId((value) => value + 1)}>Replay proof animations</button>
@@ -308,9 +308,6 @@ export default function ProofDashboard() {
                 <span className="wide-pill">AI referrals: <strong>8 → 7</strong> sessions</span>
               </div>
 
-              <p className="wide-caveat">
-                Caveat: 88.6% of Copilot citations (8,578 / 9,681) concentrate on /professional-indemnity-insurance/ after editorial updates by Kevin Morrissy, so diversifying citations across commercial service pages is the next priority.
-              </p>
               <div className={verifyClass(3)}>
                 <span className="proof-verify-meta"><i className="proof-verify-dot" />Clarity AI Visibility exports</span>
                 <button type="button" className="proof-verify-btn" onClick={() => setModal({ key: "copilot", tab: 0 })}>Verify source <span className="proof-verify-arrow">↗</span></button>

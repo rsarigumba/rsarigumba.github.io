@@ -26,7 +26,7 @@ Pages publishes `/docs` on `main`.
 
 ## QA
 
-`review/` holds the 101-check Playwright gate results and screenshots (proof animations and evidence lightbox, two-workflow tabs, spam-recovery case study, earlier client wins, responsive 390-2560, forbidden-string and dash scans), plus the live-site validation set (`live-*`).
+`review/` holds the 115-check Playwright gate results and screenshots (proof animations and evidence lightbox, two-workflow tabs, spam-recovery case study, earlier client wins, responsive 390-2560, forbidden-string and dash scans), plus the live-site validation set (`live-*`).
 
 ## Live
 

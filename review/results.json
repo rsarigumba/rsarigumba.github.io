@@ -195,6 +195,21 @@
     "detail": "line=96% bar=324px soa=0px"
   },
   {
+    "name": "[proof] caveat-free subtitle",
+    "pass": true,
+    "detail": "Selected results from client SEO and GEO programs, with exact dates and verified primary data sources."
+  },
+  {
+    "name": "[proof] card 4 has no caveat block",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[workflows] past-tense intro",
+    "pass": true,
+    "detail": ""
+  },
+  {
     "name": "[lightbox ai] opens with 2 tabs and loads image",
     "pass": true,
     "detail": "[\"GSC AI Features\",\"Semrush AI Overview\"]"
@@ -293,6 +308,61 @@
     "name": "[motion] workflow run completes",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[case] section 04 Copilot authority",
+    "pass": true,
+    "detail": "01 · The challenge|02 · What I shipped|03 · Cross-source verification|04 · Microsoft Copilot authority|Results"
+  },
+  {
+    "name": "[case] no third-party attribution",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[work] card body past tense, no caveats",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[about] strip past tense",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[headings /] legible contrast",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[headings /work/] legible contrast",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[headings /work/dream-assurance/] legible contrast",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[headings /work/landing-pages/] legible contrast",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[headings /method/] legible contrast",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[headings /about/] legible contrast",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[heading] stack title exists",
+    "pass": true,
+    "detail": "{\"text\":\"Tools I actually use\",\"color\":\"rgb(17, 17, 17)\"}"
   },
   {
     "name": "[390] overflow /",

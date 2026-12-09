@@ -726,7 +726,7 @@
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--ink-faint);
+  color: var(--ink-soft);
 }
 
 .win-grid {
@@ -1308,17 +1308,3 @@
   line-height: 1.6;
   color: var(--dark-muted);
 }
-
-.case-callout {
-  margin-top: 20px;
-  padding: 18px 20px;
-  background: var(--surface);
-  border: 1px solid var(--line-strong);
-  border-left: 3px solid var(--amber-deep);
-  border-radius: 12px;
-  font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
-
-.case-callout strong { color: var(--ink); }

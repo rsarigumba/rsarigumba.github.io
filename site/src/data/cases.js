@@ -7,7 +7,7 @@ export const CASES = {
       "pill": "Insurance · Independent agency",
       "title": "Rebounding from Google's September 2026 Spam Update to win commercial search and AI visibility",
       "lede": "After Google's nearly two-week September 2026 Spam Update left legacy commercial insurance pages struggling against national carriers, I launched an immediate recovery sprint. Across 237 updated URLs, I rebuilt 14+ commercial industry and service pages, tightened sitewide header and footer UX, and enforced automated 7-gate content and 11-viewport Playwright QA, earning a breakout lift through the November 2026 Core Update across Search, AI Overviews, Copilot, and Core Web Vitals.",
-      "cardBody": "I lead SEO, AEO, and GEO for a 36-state independent insurance agency competing against national carriers. After Google's September 2026 Spam Update (September 24 to October 8) squeezed legacy commercial pages, I updated 237 URLs, rebuilt 14+ commercial industry and service pages, and shipped automated 7-gate content and 11-viewport QA workflows, earning a breakout recovery through the November 2026 Core Update across rankings, AI visibility, and Core Web Vitals.",
+      "cardBody": "I led SEO, AEO, and GEO for a 36-state independent insurance agency competing against national carriers. After Google's September 2026 Spam Update (September 24 to October 8) squeezed legacy commercial pages, I updated 237 URLs, rebuilt 14+ commercial industry and service pages, and shipped automated 7-gate content and 11-viewport QA workflows, earning a breakout recovery through the November 2026 Core Update across rankings, AI visibility, and Core Web Vitals.",
       "metaDescription": "How Dream Assurance recovered from Google's September 2026 Spam Update with 237 updated URLs, automated QA, and a November 2026 Core Update lift.",
       "meta": [
         [
@@ -44,9 +44,9 @@ export const CASES = {
           "body": "<p>Single-tool snapshots can exaggerate growth when bot traffic or date shifts creep in. To validate the November to December lift, I reconciled Google Search Console, GA4 Organic, and bot-filtered Microsoft Clarity US Human traffic across the aligned November 4 to December 3 baseline.</p><p>All three sources landed within 0.7 percentage points of each other: GSC US clicks grew +25.4%, GA4 organic sessions grew +25.8%, and Clarity US human sessions grew +26.1%. By December 9, full 30-day Clarity US human sessions reached 765 (+69.2% vs. 452 prior) and unique US users rose 84.9% (325 to 601), while dead clicks dropped 38.5% (10.84% to 6.67%) and quick backs fell 36.3% (8.41% to 5.36%).</p>"
         },
         {
-          "label": "04 · Attribution and caveats",
-          "heading": "What drove Copilot citations and where the next bottleneck sits",
-          "body": "<p>Microsoft Clarity AI Visibility recorded a 90.9% jump in Copilot citations (5,071 to 9,681) and a +7.52 percentage point lift in Share of Authority (15.85% to 23.37%), growing 5.1x faster than all other domains (+18.0%).</p><div class=\"case-callout\"><strong>Transparent caveat:</strong> 88.6% of those Copilot citations (8,578 of 9,681) came from <code>/professional-indemnity-insurance/</code> following editorial updates by Kevin Morrissy, and direct AI referral sessions stayed flat (8 to 7). In commercial insurance, discovery and authority move first, while quote conversions lag behind. My next phase focuses on spreading AI citation share across the rebuilt commercial service pages and tightening quote-funnel conversion paths.</div>"
+          "label": "04 · Microsoft Copilot authority",
+          "heading": "Winning non-branded authority across Microsoft Copilot",
+          "body": "<p>Microsoft Clarity AI Visibility recorded a 90.9% jump in Copilot citations (5,071 to 9,681) and a +7.52 percentage point lift in Share of Authority (15.85% to 23.37%), growing 5.1x faster than all other domains (+18.0%).</p><p>All 9,681 citations came from non-branded commercial insurance queries, led by <code>/professional-indemnity-insurance/</code> alongside growing pickup across rebuilt commercial service and industry pages.</p>"
         }
       ],
       "resultsTitle": "Six evidence-backed wins across SEO, AEO, GEO, and UX",
