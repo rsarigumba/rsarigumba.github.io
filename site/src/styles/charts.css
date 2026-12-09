@@ -1,0 +1,182 @@
+.chart {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.chart text {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  fill: var(--dark-muted);
+}
+
+.chart .chart__value {
+  fill: var(--dark-text);
+  font-size: 11px;
+}
+
+.chart .chart__delta--pos {
+  fill: var(--positive);
+}
+
+.chart .chart__delta--neg {
+  fill: var(--caveat);
+}
+
+.chart .chart__grid {
+  stroke: var(--dark-line);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+}
+
+.chart .chart__track {
+  stroke: rgba(255, 255, 255, 0.1);
+}
+
+.chart .chart__arc {
+  stroke: var(--dark-text);
+  stroke-linecap: round;
+}
+
+.chart .chart__arc--accent {
+  stroke: var(--amber);
+}
+
+.chart .chart__stem {
+  stroke: rgba(255, 255, 255, 0.35);
+  stroke-width: 1.5;
+}
+
+.chart .chart__dot {
+  fill: var(--dark-text);
+}
+
+.chart .chart__dot--accent {
+  fill: var(--violet);
+}
+
+.chart .chart__line {
+  fill: none;
+  stroke: var(--amber);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chart .chart__line--muted {
+  stroke: rgba(255, 255, 255, 0.25);
+  stroke-width: 1.5;
+}
+
+.chart .chart__area {
+  fill: url(#chartAreaGradient);
+}
+
+.chart .chart__axis-label {
+  font-size: 9px;
+  letter-spacing: 0.04em;
+}
+
+.chart .chart__marker {
+  stroke: rgba(255, 255, 255, 0.28);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.chart .chart__marker-dot {
+  fill: var(--amber);
+  stroke: #090a0c;
+  stroke-width: 1.5;
+}
+
+.chart .chart__marker-label {
+  fill: var(--dark-stone);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+}
+
+/* Armory-style draw-in for the AI Overview trend chart */
+.chart--trend .chart__line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.chart--trend .chart__area,
+.chart--trend .chart__endpoint,
+.chart--trend .chart__endlabel {
+  opacity: 0;
+}
+
+.chart--trend.is-drawn .chart__line {
+  animation: trendLineDraw 2600ms cubic-bezier(0.4, 0, 0.2, 1) 120ms forwards;
+}
+
+.chart--trend.is-drawn .chart__area {
+  animation: trendFade 900ms ease-out 1600ms forwards;
+}
+
+.chart--trend.is-drawn .chart__endpoint {
+  animation: trendFade 300ms ease-out 2400ms forwards;
+}
+
+.chart--trend.is-drawn .chart__endlabel {
+  animation: trendFade 360ms ease-out 2480ms forwards;
+}
+
+@keyframes trendLineDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes trendFade {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chart--trend .chart__line {
+    stroke-dashoffset: 0;
+  }
+
+  .chart--trend .chart__area,
+  .chart--trend .chart__endpoint,
+  .chart--trend .chart__endlabel {
+    opacity: 1;
+  }
+
+  .chart--trend.is-drawn .chart__line,
+  .chart--trend.is-drawn .chart__area,
+  .chart--trend.is-drawn .chart__endpoint,
+  .chart--trend.is-drawn .chart__endlabel {
+    animation: none;
+  }
+}
+
+.chart-summary {
+  margin-top: 18px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.9;
+  color: var(--dark-muted);
+}
+
+.chart-summary strong {
+  color: var(--dark-text);
+  font-weight: 500;
+}
+
+.chart-summary .pos {
+  color: var(--positive);
+}
+
+.chart-summary .neg {
+  color: var(--caveat);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chart * {
+    transition: none !important;
+  }
+}

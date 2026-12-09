@@ -1,0 +1,442 @@
+[
+  {
+    "name": "[/] loads 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/] no walkthrough links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/] no removed case links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/] loads 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[/work/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/] no walkthrough links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/] no removed case links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/dream-assurance/] loads 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[/work/dream-assurance/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/dream-assurance/] no walkthrough links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/dream-assurance/] no removed case links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/dream-assurance/] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/landing-pages/] loads 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[/work/landing-pages/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/landing-pages/] no walkthrough links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/landing-pages/] no removed case links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/work/landing-pages/] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/method/] loads 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[/method/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/method/] no walkthrough links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/method/] no removed case links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/method/] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/about/] loads 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[/about/] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/about/] no walkthrough links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/about/] no removed case links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/about/] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/404.html] loads 200",
+    "pass": true,
+    "detail": "200"
+  },
+  {
+    "name": "[/404.html] no forbidden strings",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/404.html] no walkthrough links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/404.html] no removed case links",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[/404.html] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[home] default title (GEO)",
+    "pass": true,
+    "detail": "Reymart Sarigumba · SEO (GEO) Specialist"
+  },
+  {
+    "name": "[home] nav without Walkthroughs",
+    "pass": true,
+    "detail": "Case studies,Landing pages,Method,About"
+  },
+  {
+    "name": "[home] hero CTAs updated",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[home] In-house KPI",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[home] RC sections removed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[work] single DA accordion row",
+    "pass": true,
+    "detail": "rows=1"
+  },
+  {
+    "name": "[work] wins grid removed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[case] DA role full-time through Dec 2026",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[landing] empty state only",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[about] no experience / strips / builds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[about] no Download CV",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /work/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /work/dream-assurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /work/landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /method/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] overflow /404.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /work/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /work/dream-assurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /work/landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /method/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] overflow /404.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /work/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /work/dream-assurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /work/landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /method/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] overflow /404.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /work/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /work/dream-assurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /work/landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /method/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] overflow /404.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /work/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /work/dream-assurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /work/landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /method/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] overflow /404.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /work/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /work/dream-assurance/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /work/landing-pages/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /method/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /about/",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] overflow /404.html",
+    "pass": true,
+    "detail": ""
+  }
+]

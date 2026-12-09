@@ -1,0 +1,10 @@
+.DS_Store
+qa/
+proof-preview.html
+proof-debug.html
+
+# build/deps
+node_modules/
+site/node_modules/
+site/.next/
+site/out/
