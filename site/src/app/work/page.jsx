@@ -22,7 +22,7 @@ export default function WorkIndex() {
       <section className="work-hero">
         <div className="container">
           <span className="eyebrow">Case study &amp; client wins</span>
-          <h1 className="case-title">Dream Assurance, plus First Page agency wins</h1>
+          <h1 className="case-title">In-house results, plus earlier agency client wins</h1>
           <p className="case-lede">
             An in-depth Dream Assurance case study covering site migration, redirects, answer-first content, JSON-LD
             schema, and AI visibility, plus client wins from my First Page and iPrice Group roles, all with dated,
