@@ -5,7 +5,6 @@ import { WORKFLOWS } from "../data/dashboard";
 
 const VIEWPORT_MS = 760;
 const GATE_MS = 540;
-const AUDIT_ROW_MS = 520;
 const TAB_ORDER = ["audit", "preflight", "viewport"];
 
 function makeViewportState() {
@@ -40,12 +39,12 @@ function makePreflightState() {
 
 function makeAuditState() {
   return {
-    rows: WORKFLOWS.audit.rows.map(() => "queued"),
+    evidence: 0,
     badge: "READY",
     pass: false,
     scan: 0,
     stepStates: WORKFLOWS.audit.steps.map(() => "idle"),
-    status: "Ready · click Run workflow to inspect",
+    status: WORKFLOWS.audit.statusReady,
     logs: [],
     running: false,
   };
@@ -66,6 +65,8 @@ export default function WorkflowsSection() {
   const [vp, setVp] = useState(makeViewportState);
   const [pf, setPf] = useState(makePreflightState);
   const [au, setAu] = useState(makeAuditState);
+  const [auditZoom, setAuditZoom] = useState(false);
+  const auditHover = useRef(false);
   const timers = useRef([]);
 
   const clearTimers = useCallback(() => {
@@ -80,6 +81,26 @@ export default function WorkflowsSection() {
     mq.addEventListener("change", onChange);
     return () => mq.removeEventListener("change", onChange);
   }, []);
+
+  useEffect(() => {
+    WORKFLOWS.audit.evidence.forEach((item) => {
+      const img = new Image();
+      img.src = item.src;
+    });
+  }, []);
+
+  useEffect(() => {
+    if (!auditZoom) return undefined;
+    const onKey = (event) => {
+      if (event.key === "Escape") setAuditZoom(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [auditZoom]);
 
   useEffect(() => {
     clearTimers();
@@ -141,57 +162,68 @@ export default function WorkflowsSection() {
       if (reduced) {
         setAu({
           ...makeAuditState(),
-          rows: wf.rows.map(() => "verified"),
+          evidence: wf.evidence.length - 1,
           badge: "AUDIT COMPLETE",
           pass: true,
           stepStates: wf.steps.map(() => "done"),
-          status: "Done · workbook ready for review",
+          status: wf.statusDone,
           logs: [...wf.logs],
         });
         return clearTimers;
       }
-      setAu((state) => ({ ...state, running: true, status: "Running automated checks..." }));
-      const rowStepMs = AUDIT_ROW_MS;
-      wf.rows.forEach((_, idx) => {
-        timers.current.push(setTimeout(() => {
-          setAu((state) => ({
-            ...state,
-            rows: state.rows.map((value, index) => (index === idx ? "checking" : value)),
-            badge: "AUDITING...",
-            pass: false,
-            scan: state.scan + 1,
-          }));
-        }, idx * rowStepMs));
-        timers.current.push(setTimeout(() => {
-          setAu((state) => ({
-            ...state,
-            rows: state.rows.map((value, index) => (index === idx ? "verified" : value)),
-            badge: idx === wf.rows.length - 1 ? "AUDIT COMPLETE" : "AUDITING...",
-            pass: idx === wf.rows.length - 1,
-          }));
-        }, idx * rowStepMs + 340));
-      });
-      const auditLogMs = Math.floor((wf.rows.length * rowStepMs) / wf.steps.length);
-      wf.steps.forEach((_, idx) => {
-        timers.current.push(setTimeout(() => {
-          setAu((state) => ({
-            ...state,
-            stepStates: stepNext(state.stepStates, idx),
-            logs: wf.logs[idx] ? [...state.logs, wf.logs[idx]] : state.logs,
-          }));
-        }, idx * auditLogMs));
-      });
+      setAu((state) => ({
+        ...state,
+        running: true,
+        status: wf.statusRunning,
+        badge: "RUNNING",
+        stepStates: stepNext(state.stepStates, 0),
+      }));
+
+      const setSlide = (index) => {
+        if (auditHover.current) return;
+        setAu((state) => ({ ...state, evidence: index, scan: state.scan + 1 }));
+      };
+
       timers.current.push(setTimeout(() => {
         setAu((state) => ({
           ...state,
-          rows: state.rows.map(() => "verified"),
+          stepStates: stepNext(state.stepStates, 1),
+          logs: [...state.logs, wf.logs[0]],
+        }));
+        setSlide(1);
+      }, 1200));
+      timers.current.push(setTimeout(() => {
+        setAu((state) => ({
+          ...state,
+          stepStates: stepNext(state.stepStates, 2),
+          logs: [...state.logs, wf.logs[1]],
+        }));
+        setSlide(2);
+      }, 2400));
+      timers.current.push(setTimeout(() => {
+        setAu((state) => ({ ...state, logs: [...state.logs, wf.logs[2]] }));
+        setSlide(3);
+      }, 3600));
+      timers.current.push(setTimeout(() => {
+        setAu((state) => ({
+          ...state,
+          stepStates: stepNext(state.stepStates, 3),
+          logs: [...state.logs, wf.logs[3]],
+        }));
+        setSlide(4);
+      }, 4800));
+      timers.current.push(setTimeout(() => {
+        setAu((state) => ({
+          ...state,
+          evidence: wf.evidence.length - 1,
           badge: "AUDIT COMPLETE",
           pass: true,
           stepStates: state.stepStates.map(() => "done"),
-          status: "Done · workbook ready for review",
+          status: wf.statusDone,
           running: false,
+          logs: [...wf.logs],
         }));
-      }, wf.rows.length * rowStepMs + 220));
+      }, 6000));
       return clearTimers;
     }
 
@@ -283,6 +315,21 @@ export default function WorkflowsSection() {
     }));
   };
 
+  const selectAuditEvidence = (index) => {
+    clearTimers();
+    const total = WORKFLOWS.audit.evidence.length;
+    const next = ((index % total) + total) % total;
+    setAu((state) => ({
+      ...state,
+      evidence: next,
+      scan: state.scan + 1,
+      badge: "PAUSED",
+      pass: false,
+      status: WORKFLOWS.audit.statusPaused,
+      running: false,
+    }));
+  };
+
   return (
     <section className="workflows" id="workflows" aria-labelledby="workflows-title">
       <div className="container">
@@ -292,16 +339,16 @@ export default function WorkflowsSection() {
 
         <div className="workflows__intro-row">
           <p className="workflows__sub">
-            I automate the repetitive parts of SEO, GEO, and front-end QA so I can spend more time on strategy: verifying sources, prioritizing fixes, and reviewing every page before it goes live. Here are three live workflows I built and ran for Dream Assurance.
+            I automate the repetitive parts of technical SEO, content QA, and responsive testing so I can spend more time on strategy: verifying sources, prioritizing what moves the needle, and reviewing pages before they go live. Here are three real workflows I built and ran at Dream Assurance.
           </p>
           <div className="human-pill">
             <span className="human-pill__dot" />
-            <span>Human-checked before anything ships</span>
+            <span>Human-reviewed before anything ships</span>
           </div>
         </div>
 
         <div className="wf-selector-head">
-          <span>Three live workflows</span>
+          <span>Three real workflows</span>
           <span>Pick one to see how it runs</span>
         </div>
 
@@ -348,6 +395,8 @@ export default function WorkflowsSection() {
                 </li>
               ))}
             </ol>
+
+            {wf.manual ? <p className="manual">{wf.manual}</p> : null}
           </div>
 
           <div>
@@ -403,39 +452,59 @@ export default function WorkflowsSection() {
                     </div>
                   </div>
                 ) : tab === "audit" ? (
-                  <div className="au-demo">
+                  <div className="au-evidence">
                     <div className="vp-demo__bar">
                       <span className="vp-demo__readout">
                         <span className={`vp-demo__dot${au.pass ? " is-pass" : ""}`} />
-                        <span>Dream Assurance · technical audit workbook</span>
+                        <span>{wf.readout}</span>
                       </span>
                       <span className={`vp-demo__badge${au.pass ? " is-pass" : ""}`}>{au.badge}</span>
                     </div>
-                    <div className="au-sheet">
-                      <div className="au-sheet__head">
-                        <span>Technical audit workbook · Overview</span>
-                        <span className="au-sheet__count">237 URLs · sitewide</span>
-                      </div>
-                      <div className="au-table-wrap">
-                        <table className="au-table" aria-label="Dream Assurance technical audit checks">
-                          <thead>
-                            <tr><th>Check</th><th>Scope</th><th>Evidence</th><th>Status</th></tr>
-                          </thead>
-                          <tbody>
-                            {WORKFLOWS.audit.rows.map((row, idx) => (
-                              <tr className={`au-row${au.rows[idx] === "checking" ? " is-checking" : ""}${au.rows[idx] === "verified" ? " is-verified" : ""}`} key={row.check}>
-                                <td className="au-row__check">{row.check}</td>
-                                <td>{row.scope}</td>
-                                <td>{row.evidence}</td>
-                                <td className="au-row__status">{au.rows[idx] === "verified" ? "Verified" : au.rows[idx] === "checking" ? "Auditing" : "Queued"}</td>
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
-                      </div>
-                      <div className="au-sheet__foot">CWV 73 → 86/100 · CLS 0.085 → 0.013 · 0 JS errors</div>
-                      <div key={`scan-${au.scan}`} className={au.scan ? "vp-scanline is-scanning" : "vp-scanline"} />
+                    <div
+                      className="au-frame"
+                      role="button"
+                      tabIndex={0}
+                      aria-label="Open the current audit slide at full size"
+                      onMouseEnter={() => { auditHover.current = true; }}
+                      onMouseLeave={() => { auditHover.current = false; }}
+                      onClick={() => setAuditZoom(true)}
+                      onKeyDown={(event) => {
+                        if (event.key === "ArrowLeft") { event.preventDefault(); selectAuditEvidence(au.evidence - 1); }
+                        if (event.key === "ArrowRight") { event.preventDefault(); selectAuditEvidence(au.evidence + 1); }
+                      }}
+                    >
+                      <img
+                        className="au-frame__img"
+                        key={wf.evidence[au.evidence].src}
+                        src={wf.evidence[au.evidence].src}
+                        alt={wf.evidence[au.evidence].alt}
+                      />
+                      <span className="au-caption">
+                        <span>
+                          <b>{wf.evidence[au.evidence].title}</b>
+                          <small>{wf.evidence[au.evidence].caption}</small>
+                        </span>
+                        <span className="au-count">{au.evidence + 1} / {wf.evidence.length}</span>
+                      </span>
+                      <button className="au-arrow au-arrow--prev" type="button" aria-label="Previous audit slide" onClick={(event) => { event.stopPropagation(); selectAuditEvidence(au.evidence - 1); }}>←</button>
+                      <button className="au-arrow au-arrow--next" type="button" aria-label="Next audit slide" onClick={(event) => { event.stopPropagation(); selectAuditEvidence(au.evidence + 1); }}>→</button>
+                      <span key={`scan-${au.scan}`} className={au.scan ? "vp-scanline is-scanning" : "vp-scanline"} />
                     </div>
+                    <div className="au-filmstrip" role="group" aria-label="Audit slides">
+                      {wf.evidence.map((item, idx) => (
+                        <button
+                          className={`au-film${au.evidence === idx ? " is-active" : ""}`}
+                          type="button"
+                          key={item.src}
+                          onClick={() => selectAuditEvidence(idx)}
+                          aria-current={au.evidence === idx ? "true" : undefined}
+                        >
+                          <img src={item.src} alt="" />
+                          <span>{item.thumb}</span>
+                        </button>
+                      ))}
+                    </div>
+                    <p className="au-hint">{wf.hint}</p>
                   </div>
                 ) : (
                   <div className="pf-demo">
@@ -480,15 +549,37 @@ export default function WorkflowsSection() {
               </div>
             </div>
 
-            <div className="wf-stats-bar">
-              <span>{wf.statLeft}</span>
-              <span>{wf.statRight}</span>
-            </div>
+            {wf.stats4 ? (
+              <div className="wf-stats">
+                {wf.stats4.map((stat) => (
+                  <div className="wf-stat" key={stat.label}>
+                    <strong>{stat.value}</strong>
+                    <span>{stat.label}</span>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="wf-stats-bar">
+                <span>{wf.statLeft}</span>
+                <span>{wf.statRight}</span>
+              </div>
+            )}
 
             <div className="wf-controls">
               <button type="button" className="wf-run-btn" onClick={() => setRunToken((value) => value + 1)} disabled={demo.running}>
-                {demo.running ? "Running" : "Run workflow"}
+                {demo.running ? "Running" : demo.stepStates?.every((state) => state === "done") ? "Run again" : "Run workflow"}
               </button>
+              {tab === "audit" ? (
+                <a
+                  className="download-btn"
+                  href={wf.download.href}
+                  download
+                  aria-label={wf.download.aria}
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="M7 10l5 5 5-5" /><path d="M5 21h14" /></svg>
+                  <span><b>{wf.download.label}</b><small>{wf.download.helper}</small></span>
+                </a>
+              ) : null}
               <span className="wf-status-text">{demo.status}</span>
             </div>
 
@@ -500,6 +591,13 @@ export default function WorkflowsSection() {
           </div>
         </div>
       </div>
+      {tab === "audit" && auditZoom ? (
+        <div className="au-lightbox" role="dialog" aria-modal="true" aria-label="Audit slide preview" onClick={(event) => { if (event.target === event.currentTarget) setAuditZoom(false); }}>
+          <button className="au-lightbox__close" type="button" onClick={() => setAuditZoom(false)}>Close ×</button>
+          <img src={wf.evidence[au.evidence].src} alt={wf.evidence[au.evidence].alt} />
+          <div className="au-lightbox__caption">{wf.evidence[au.evidence].title} · {wf.evidence[au.evidence].caption}</div>
+        </div>
+      ) : null}
     </section>
   );
 }
