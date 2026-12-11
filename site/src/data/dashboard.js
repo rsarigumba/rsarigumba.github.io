@@ -248,16 +248,16 @@ export const WORKFLOWS = {
     steps: [
       { title: "Crawl the full site", desc: "Run a sitewide Screaming Frog crawl and group all 832 HTML URLs by template, page type, and HTTP status." },
       { title: "Flag broken links & indexing issues", desc: "Isolate 404/410 errors, redirect chains, canonical conflicts, and accidental noindex tags directly from crawl data." },
-      { title: "Check on-page SEO & page speed", desc: "Audit missing or long title tags, missing meta descriptions, H1 structure, image alt text, and PageSpeed/Core Web Vitals scores." },
+      { title: "Check on-page SEO & page speed", desc: "Audit missing or long title tags, missing meta descriptions, H1 structure, image alt text, and PageSpeed performance scores (including TBT)." },
       { title: "Prioritize fixes by impact", desc: "Score every issue by traffic impact and effort, then export a client-ready Excel workbook with raw URL tabs for developers and editors." },
     ],
     manual: "What stays manual: deciding which revenue-driving fixes go first, approving copy and URL structure changes, and walking stakeholders through the roadmap.",
     evidence: [
       { thumb: "Summary", title: "Audit overview", caption: "Executive summary · 832 HTML URLs · 434 live pages", src: "/audit/summary.webp", alt: "Dream Assurance technical audit executive summary" },
-      { thumb: "4xx errors", title: "Broken links (4xx)", caption: "Internal 4xx tab · 341 broken URLs · 59 linked internally", src: "/audit/4xx-errors.webp", alt: "Internal 4xx errors worksheet with 341 URLs" },
+      { thumb: "4xx errors", title: "Broken links (4xx)", caption: "4xx errors tab · 341 broken URLs · 59 linked internally", src: "/audit/4xx-errors.webp", alt: "4xx errors worksheet with 341 URLs" },
       { thumb: "Titles & meta", title: "Titles & meta descriptions", caption: "On-page tabs · 102 missing descriptions · 66 long titles", src: "/audit/titles-meta.webp", alt: "Titles and meta descriptions issue worksheet" },
       { thumb: "Headings", title: "H1 heading structure", caption: "Heading tabs · 71 missing H1s · 14 duplicate/multiple H1s", src: "/audit/headings.webp", alt: "H1 heading structure issue worksheet" },
-      { thumb: "PageSpeed", title: "PageSpeed & Core Web Vitals", caption: "CWV tab · 409 tested pages · 63.3/100 avg score", src: "/audit/pagespeed.webp", alt: "PageSpeed and Core Web Vitals worksheet" },
+      { thumb: "PageSpeed lab", title: "PageSpeed & Performance (Lab)", caption: "Lab metrics · 409 tested pages · 63.3/100 avg score", src: "/audit/pagespeed.webp", alt: "PageSpeed and performance lab worksheet" },
       { thumb: "Crawl & tools", title: "Screaming Frog & Semrush", caption: "Crawl & visibility context · Oct 2026", src: "/audit/crawl-tools.webp", alt: "Screaming Frog crawl and Semrush visibility context" },
     ],
     stats4: [

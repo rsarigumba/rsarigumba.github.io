@@ -372,7 +372,7 @@ export default function WorkflowsSection() {
           })}
         </div>
 
-        <div className="wf-stage">
+        <div className="wf-stage" data-tab={tab}>
           <div>
             <div className="wf-left__eyebrow">{wf.eyebrow}</div>
             <div className="wf-left__client">{wf.client}</div>
@@ -396,7 +396,12 @@ export default function WorkflowsSection() {
               ))}
             </ol>
 
-            {wf.manual ? <p className="manual">{wf.manual}</p> : null}
+            {wf.manual ? (
+              <p className="manual">
+                <b>What stays manual:</b>
+                {wf.manual.replace("What stays manual:", "")}
+              </p>
+            ) : null}
           </div>
 
           <div>
