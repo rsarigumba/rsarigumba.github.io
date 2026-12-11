@@ -2,7 +2,7 @@
   {
     "name": "[1440] three workflow tabs",
     "pass": true,
-    "detail": "11-Viewport Visual QA | Content Preflight | Site audit"
+    "detail": "Technical audit | Content Preflight | 11-Viewport Visual QA"
   },
   {
     "name": "[1440] audit completes (reduced)",
@@ -27,7 +27,7 @@
   {
     "name": "[390] three workflow tabs",
     "pass": true,
-    "detail": "11-Viewport Visual QA | Content Preflight | Site audit"
+    "detail": "Technical audit | Content Preflight | 11-Viewport Visual QA"
   },
   {
     "name": "[390] audit completes (reduced)",
@@ -52,7 +52,7 @@
   {
     "name": "[768] three workflow tabs",
     "pass": true,
-    "detail": "11-Viewport Visual QA | Content Preflight | Site audit"
+    "detail": "Technical audit | Content Preflight | 11-Viewport Visual QA"
   },
   {
     "name": "[768] audit completes (reduced)",
@@ -77,7 +77,7 @@
   {
     "name": "[motion] audit animates row checks",
     "pass": true,
-    "detail": "{\"auditing\":1,\"verified\":1,\"badge\":\"AUDITING...\",\"logs\":1}"
+    "detail": "{\"auditing\":1,\"verified\":4,\"badge\":\"AUDITING...\",\"logs\":3}"
   },
   {
     "name": "[motion] audit run completes",
