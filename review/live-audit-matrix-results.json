@@ -802,7 +802,7 @@
   {
     "name": "[1280] filmstrip fits without page scroll",
     "pass": true,
-    "detail": "{\"sw\":531,\"cw\":531}"
+    "detail": "{\"sw\":554,\"cw\":554}"
   },
   {
     "name": "[1280] download control exact",
@@ -828,6 +828,11 @@
     "name": "[1280] preflight no 36-state wording",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[1280] audit stage fits viewport",
+    "pass": true,
+    "detail": "{\"stage\":789,\"vh\":800}"
   },
   {
     "name": "[1280] no runtime errors",
@@ -882,7 +887,7 @@
   {
     "name": "[1440] filmstrip fits without page scroll",
     "pass": true,
-    "detail": "{\"sw\":575,\"cw\":575}"
+    "detail": "{\"sw\":597,\"cw\":597}"
   },
   {
     "name": "[1440] download control exact",
@@ -908,6 +913,11 @@
     "name": "[1440] preflight no 36-state wording",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[1440] audit stage fits viewport",
+    "pass": true,
+    "detail": "{\"stage\":781,\"vh\":900}"
   },
   {
     "name": "[1440] no runtime errors",
@@ -962,7 +972,7 @@
   {
     "name": "[1920] filmstrip fits without page scroll",
     "pass": true,
-    "detail": "{\"sw\":575,\"cw\":575}"
+    "detail": "{\"sw\":597,\"cw\":597}"
   },
   {
     "name": "[1920] download control exact",
@@ -988,6 +998,11 @@
     "name": "[1920] preflight no 36-state wording",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[1920] audit stage fits viewport",
+    "pass": true,
+    "detail": "{\"stage\":815,\"vh\":1080}"
   },
   {
     "name": "[1920] no runtime errors",
@@ -1042,7 +1057,7 @@
   {
     "name": "[2560] filmstrip fits without page scroll",
     "pass": true,
-    "detail": "{\"sw\":575,\"cw\":575}"
+    "detail": "{\"sw\":597,\"cw\":597}"
   },
   {
     "name": "[2560] download control exact",
@@ -1068,6 +1083,11 @@
     "name": "[2560] preflight no 36-state wording",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[2560] audit stage fits viewport",
+    "pass": true,
+    "detail": "{\"stage\":815,\"vh\":1440}"
   },
   {
     "name": "[2560] no runtime errors",
@@ -1122,7 +1142,7 @@
   {
     "name": "[3440] filmstrip fits without page scroll",
     "pass": true,
-    "detail": "{\"sw\":575,\"cw\":575}"
+    "detail": "{\"sw\":597,\"cw\":597}"
   },
   {
     "name": "[3440] download control exact",
@@ -1148,6 +1168,11 @@
     "name": "[3440] preflight no 36-state wording",
     "pass": true,
     "detail": ""
+  },
+  {
+    "name": "[3440] audit stage fits viewport",
+    "pass": true,
+    "detail": "{\"stage\":815,\"vh\":1440}"
   },
   {
     "name": "[3440] no runtime errors",

@@ -32,12 +32,17 @@
   {
     "name": "[copy] audit steps exact",
     "pass": true,
-    "detail": "[[\"Crawl the full site\",\"Run a sitewide Screaming Frog crawl and group all 832 HTML URLs by template, page type, and HTTP status.\"],[\"Flag broken links & indexing issues\",\"Isolate 404/410 errors, redirect chains, canonical conflicts, and accidental noindex tags directly from crawl data.\"],[\"Check on-page SEO & page speed\",\"Audit missing or long title tags, missing meta descriptions, H1 structure, image alt text, and PageSpeed/Core Web Vitals scores.\"],[\"Prioritize fixes by impact\",\"Score every issue by traffic impact and effort, then export a client-ready Excel workbook with raw URL tabs for developers and editors.\"]]"
+    "detail": "[[\"Crawl the full site\",\"Run a sitewide Screaming Frog crawl and group all 832 HTML URLs by template, page type, and HTTP status.\"],[\"Flag broken links & indexing issues\",\"Isolate 404/410 errors, redirect chains, canonical conflicts, and accidental noindex tags directly from crawl data.\"],[\"Check on-page SEO & page speed\",\"Audit missing or long title tags, missing meta descriptions, H1 structure, image alt text, and PageSpeed performance scores (including TBT).\"],[\"Prioritize fixes by impact\",\"Score every issue by traffic impact and effort, then export a client-ready Excel workbook with raw URL tabs for developers and editors.\"]]"
   },
   {
     "name": "[copy] manual exact",
     "pass": true,
     "detail": "What stays manual: deciding which revenue-driving fixes go first, approving copy and URL structure changes, and walking stakeholders through the roadmap."
+  },
+  {
+    "name": "[style] manual matches reference",
+    "pass": true,
+    "detail": "{\"font\":\"\\\"JetBrains Mono\\\", SFMono-Regular, Consolas, monospace\",\"size\":\"9px\",\"border\":\"1px solid\",\"label\":\"What stays manual:\",\"weight\":\"500\"}"
   },
   {
     "name": "[copy] window/readout/hint/footer exact",
@@ -92,7 +97,7 @@
   {
     "name": "[slides] 2 exact",
     "pass": true,
-    "detail": "{\"title\":\"Broken links (4xx)\",\"caption\":\"Internal 4xx tab · 341 broken URLs · 59 linked internally\",\"count\":\"2 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+    "detail": "{\"title\":\"Broken links (4xx)\",\"caption\":\"4xx errors tab · 341 broken URLs · 59 linked internally\",\"count\":\"2 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
   },
   {
     "name": "[slides] 3 exact",
@@ -107,7 +112,7 @@
   {
     "name": "[slides] 5 exact",
     "pass": true,
-    "detail": "{\"title\":\"PageSpeed & Core Web Vitals\",\"caption\":\"CWV tab · 409 tested pages · 63.3/100 avg score\",\"count\":\"5 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+    "detail": "{\"title\":\"PageSpeed & Performance (Lab)\",\"caption\":\"Lab metrics · 409 tested pages · 63.3/100 avg score\",\"count\":\"5 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
   },
   {
     "name": "[slides] 6 exact",
