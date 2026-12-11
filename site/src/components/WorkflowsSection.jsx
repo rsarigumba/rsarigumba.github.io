@@ -563,12 +563,12 @@ export default function WorkflowsSection() {
                   </div>
                 ))}
               </div>
-            ) : (
+            ) : wf.statLeft ? (
               <div className="wf-stats-bar">
                 <span>{wf.statLeft}</span>
                 <span>{wf.statRight}</span>
               </div>
-            )}
+            ) : null}
 
             <div className="wf-controls">
               <button type="button" className="wf-run-btn" onClick={() => setRunToken((value) => value + 1)} disabled={demo.running}>

@@ -259,12 +259,6 @@ export const WORKFLOWS = {
       { thumb: "Headings", title: "H1 heading structure", caption: "Heading tabs · 71 missing H1s · 14 duplicate/multiple H1s", src: "/audit/headings.webp", alt: "H1 heading structure issue worksheet" },
       { thumb: "PageSpeed lab", title: "PageSpeed & Performance (Lab)", caption: "Lab metrics · 409 tested pages · 63.3/100 avg score", src: "/audit/pagespeed.webp", alt: "PageSpeed and performance lab worksheet" },
     ],
-    stats4: [
-      { value: "341", label: "Broken URLs (4xx) · 59 linked internally" },
-      { value: "102", label: "Missing meta descriptions" },
-      { value: "71", label: "Pages missing an H1" },
-      { value: "63.3", label: "Avg. PageSpeed score / 100" },
-    ],
     download: {
       href: "/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx",
       label: "Download sample audit (XLSX)",
