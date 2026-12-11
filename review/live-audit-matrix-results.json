@@ -25,11 +25,6 @@
     "detail": "200 image/webp"
   },
   {
-    "name": "asset crawl-tools.webp 200 webp",
-    "pass": true,
-    "detail": "200 image/webp"
-  },
-  {
     "name": "asset public XLSX 200 spreadsheet",
     "pass": true,
     "detail": "200 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
@@ -75,14 +70,14 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[320] filmstrip 6 slides",
+    "name": "[320] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[320] filmstrip horizontal scroll",
     "pass": true,
-    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":196}"
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":588,\"cw\":196}"
   },
   {
     "name": "[320] download control exact",
@@ -92,7 +87,7 @@
   {
     "name": "[320] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[320] zero banned terms in workflow copy",
@@ -155,14 +150,14 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[360] filmstrip 6 slides",
+    "name": "[360] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[360] filmstrip horizontal scroll",
     "pass": true,
-    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":236}"
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":588,\"cw\":236}"
   },
   {
     "name": "[360] download control exact",
@@ -172,7 +167,7 @@
   {
     "name": "[360] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[360] zero banned terms in workflow copy",
@@ -235,14 +230,14 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[375] filmstrip 6 slides",
+    "name": "[375] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[375] filmstrip horizontal scroll",
     "pass": true,
-    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":251}"
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":588,\"cw\":251}"
   },
   {
     "name": "[375] download control exact",
@@ -252,7 +247,7 @@
   {
     "name": "[375] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[375] zero banned terms in workflow copy",
@@ -315,14 +310,14 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[390] filmstrip 6 slides",
+    "name": "[390] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[390] filmstrip horizontal scroll",
     "pass": true,
-    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":266}"
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":588,\"cw\":266}"
   },
   {
     "name": "[390] download control exact",
@@ -332,7 +327,7 @@
   {
     "name": "[390] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[390] zero banned terms in workflow copy",
@@ -395,14 +390,14 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[414] filmstrip 6 slides",
+    "name": "[414] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[414] filmstrip horizontal scroll",
     "pass": true,
-    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":290}"
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":588,\"cw\":290}"
   },
   {
     "name": "[414] download control exact",
@@ -412,7 +407,7 @@
   {
     "name": "[414] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[414] zero banned terms in workflow copy",
@@ -475,14 +470,14 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[430] filmstrip 6 slides",
+    "name": "[430] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[430] filmstrip horizontal scroll",
     "pass": true,
-    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":306}"
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":588,\"cw\":306}"
   },
   {
     "name": "[430] download control exact",
@@ -492,7 +487,7 @@
   {
     "name": "[430] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[430] zero banned terms in workflow copy",
@@ -555,9 +550,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[768] filmstrip 6 slides",
+    "name": "[768] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[768] filmstrip fits without page scroll",
@@ -572,7 +567,7 @@
   {
     "name": "[768] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[768] zero banned terms in workflow copy",
@@ -635,9 +630,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[834] filmstrip 6 slides",
+    "name": "[834] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[834] filmstrip fits without page scroll",
@@ -652,7 +647,7 @@
   {
     "name": "[834] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[834] zero banned terms in workflow copy",
@@ -715,9 +710,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[1024] filmstrip 6 slides",
+    "name": "[1024] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[1024] filmstrip fits without page scroll",
@@ -732,7 +727,7 @@
   {
     "name": "[1024] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[1024] zero banned terms in workflow copy",
@@ -795,9 +790,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[1280] filmstrip 6 slides",
+    "name": "[1280] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[1280] filmstrip fits without page scroll",
@@ -812,7 +807,7 @@
   {
     "name": "[1280] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[1280] zero banned terms in workflow copy",
@@ -832,7 +827,7 @@
   {
     "name": "[1280] audit stage fits viewport",
     "pass": true,
-    "detail": "{\"stage\":789,\"vh\":800}"
+    "detail": "{\"stage\":799,\"vh\":800}"
   },
   {
     "name": "[1280] no runtime errors",
@@ -880,9 +875,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[1440] filmstrip 6 slides",
+    "name": "[1440] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[1440] filmstrip fits without page scroll",
@@ -897,7 +892,7 @@
   {
     "name": "[1440] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[1440] zero banned terms in workflow copy",
@@ -917,7 +912,7 @@
   {
     "name": "[1440] audit stage fits viewport",
     "pass": true,
-    "detail": "{\"stage\":781,\"vh\":900}"
+    "detail": "{\"stage\":785,\"vh\":900}"
   },
   {
     "name": "[1440] no runtime errors",
@@ -965,9 +960,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[1920] filmstrip 6 slides",
+    "name": "[1920] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[1920] filmstrip fits without page scroll",
@@ -982,7 +977,7 @@
   {
     "name": "[1920] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[1920] zero banned terms in workflow copy",
@@ -1002,7 +997,7 @@
   {
     "name": "[1920] audit stage fits viewport",
     "pass": true,
-    "detail": "{\"stage\":815,\"vh\":1080}"
+    "detail": "{\"stage\":826,\"vh\":1080}"
   },
   {
     "name": "[1920] no runtime errors",
@@ -1050,9 +1045,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[2560] filmstrip 6 slides",
+    "name": "[2560] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[2560] filmstrip fits without page scroll",
@@ -1067,7 +1062,7 @@
   {
     "name": "[2560] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[2560] zero banned terms in workflow copy",
@@ -1087,7 +1082,7 @@
   {
     "name": "[2560] audit stage fits viewport",
     "pass": true,
-    "detail": "{\"stage\":815,\"vh\":1440}"
+    "detail": "{\"stage\":826,\"vh\":1440}"
   },
   {
     "name": "[2560] no runtime errors",
@@ -1135,9 +1130,9 @@
     "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
   },
   {
-    "name": "[3440] filmstrip 6 slides",
+    "name": "[3440] filmstrip 5 slides",
     "pass": true,
-    "detail": "6"
+    "detail": "5"
   },
   {
     "name": "[3440] filmstrip fits without page scroll",
@@ -1152,7 +1147,7 @@
   {
     "name": "[3440] frame matches active film",
     "pass": true,
-    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+    "detail": "/audit/pagespeed.webp / active /audit/pagespeed.webp"
   },
   {
     "name": "[3440] zero banned terms in workflow copy",
@@ -1172,7 +1167,7 @@
   {
     "name": "[3440] audit stage fits viewport",
     "pass": true,
-    "detail": "{\"stage\":815,\"vh\":1440}"
+    "detail": "{\"stage\":826,\"vh\":1440}"
   },
   {
     "name": "[3440] no runtime errors",
@@ -1205,14 +1200,14 @@
     "detail": "[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"]"
   },
   {
-    "name": "[390] run: final slide 6/6",
+    "name": "[390] run: final slide 5/5",
     "pass": true,
-    "detail": "6 / 6 Screaming Frog & Semrush"
+    "detail": "5 / 5 PageSpeed & Performance (Lab)"
   },
   {
     "name": "[390] arrow advances and pauses",
     "pass": true,
-    "detail": "{\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"count\":\"1 / 6\",\"src\":\"/audit/summary.webp\"}"
+    "detail": "{\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"count\":\"1 / 5\",\"src\":\"/audit/summary.webp\"}"
   },
   {
     "name": "[390] lightbox opens",
@@ -1255,14 +1250,14 @@
     "detail": "[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"]"
   },
   {
-    "name": "[1440] run: final slide 6/6",
+    "name": "[1440] run: final slide 5/5",
     "pass": true,
-    "detail": "6 / 6 Screaming Frog & Semrush"
+    "detail": "5 / 5 PageSpeed & Performance (Lab)"
   },
   {
     "name": "[1440] arrow advances and pauses",
     "pass": true,
-    "detail": "{\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"count\":\"1 / 6\",\"src\":\"/audit/summary.webp\"}"
+    "detail": "{\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"count\":\"1 / 5\",\"src\":\"/audit/summary.webp\"}"
   },
   {
     "name": "[1440] lightbox opens",

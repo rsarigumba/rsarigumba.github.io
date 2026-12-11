@@ -77,7 +77,7 @@
   {
     "name": "[run] completes with exact state",
     "pass": true,
-    "detail": "{\"badge\":\"AUDIT COMPLETE\",\"status\":\"Done · workbook ready to download\",\"logs\":[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"],\"done\":4,\"active\":0,\"counter\":\"6 / 6\",\"imgSrc\":\"/audit/crawl-tools.webp\",\"imgLoaded\":true,\"runLabel\":\"Run again\"}"
+    "detail": "{\"badge\":\"AUDIT COMPLETE\",\"status\":\"Done · workbook ready to download\",\"logs\":[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"],\"done\":4,\"active\":0,\"counter\":\"5 / 5\",\"imgSrc\":\"/audit/pagespeed.webp\",\"imgLoaded\":true,\"runLabel\":\"Run again\"}"
   },
   {
     "name": "[run] logs exact",
@@ -92,32 +92,27 @@
   {
     "name": "[slides] 1 exact",
     "pass": true,
-    "detail": "{\"title\":\"Audit overview\",\"caption\":\"Executive summary · 832 HTML URLs · 434 live pages\",\"count\":\"1 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+    "detail": "{\"title\":\"Audit overview\",\"caption\":\"Executive summary · 832 HTML URLs · 434 live pages\",\"count\":\"1 / 5\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
   },
   {
     "name": "[slides] 2 exact",
     "pass": true,
-    "detail": "{\"title\":\"Broken links (4xx)\",\"caption\":\"4xx errors tab · 341 broken URLs · 59 linked internally\",\"count\":\"2 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+    "detail": "{\"title\":\"Broken links (4xx)\",\"caption\":\"4xx errors tab · 341 broken URLs · 59 linked internally\",\"count\":\"2 / 5\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
   },
   {
     "name": "[slides] 3 exact",
     "pass": true,
-    "detail": "{\"title\":\"Titles & meta descriptions\",\"caption\":\"On-page tabs · 102 missing descriptions · 66 long titles\",\"count\":\"3 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+    "detail": "{\"title\":\"Titles & meta descriptions\",\"caption\":\"On-page tabs · 102 missing descriptions · 66 long titles\",\"count\":\"3 / 5\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
   },
   {
     "name": "[slides] 4 exact",
     "pass": true,
-    "detail": "{\"title\":\"H1 heading structure\",\"caption\":\"Heading tabs · 71 missing H1s · 14 duplicate/multiple H1s\",\"count\":\"4 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+    "detail": "{\"title\":\"H1 heading structure\",\"caption\":\"Heading tabs · 71 missing H1s · 14 duplicate/multiple H1s\",\"count\":\"4 / 5\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
   },
   {
     "name": "[slides] 5 exact",
     "pass": true,
-    "detail": "{\"title\":\"PageSpeed & Performance (Lab)\",\"caption\":\"Lab metrics · 409 tested pages · 63.3/100 avg score\",\"count\":\"5 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
-  },
-  {
-    "name": "[slides] 6 exact",
-    "pass": true,
-    "detail": "{\"title\":\"Screaming Frog & Semrush\",\"caption\":\"Crawl & visibility context · Oct 2026\",\"count\":\"6 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+    "detail": "{\"title\":\"PageSpeed & Performance (Lab)\",\"caption\":\"Lab metrics · 409 tested pages · 63.3/100 avg score\",\"count\":\"5 / 5\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
   },
   {
     "name": "[evidence] arrow advances",
@@ -217,6 +212,6 @@
   {
     "name": "[reduced] final static state",
     "pass": true,
-    "detail": "{\"badge\":\"AUDIT COMPLETE\",\"done\":4,\"logs\":4,\"count\":\"6 / 6\"}"
+    "detail": "{\"badge\":\"AUDIT COMPLETE\",\"done\":4,\"logs\":4,\"count\":\"5 / 5\"}"
   }
 ]
