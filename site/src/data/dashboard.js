@@ -234,7 +234,7 @@ export const WORKFLOWS = {
     eyebrow: "TECHNICAL SEO & SITE HEALTH WORKFLOW",
     client: "Dream Assurance Group",
     scope: "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES",
-    headline: "Audit the whole site, not just the pages you plan to update",
+    headline: "From raw site crawl to client-ready audit workbook",
     why: "Updating a handful of pages won't fix hidden sitewide problems. I built this workflow to turn a full Screaming Frog crawl into a clean, prioritized Excel workbook. It separates broken links and indexing issues from on-page gaps, groups every affected URL by issue type, and ranks what to fix first by business impact.",
     windowTitle: "Screaming Frog crawl + Python audit workbook · Oct 2026",
     readout: "Dream Assurance · real audit screenshots",
