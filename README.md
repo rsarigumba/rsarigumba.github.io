@@ -4,7 +4,7 @@ Second portfolio for the `rsarigumba` GitHub account. Dream Assurance focused, n
 
 ## What this site contains
 
-- Home: hero (SEO (GEO) Specialist), Dream Assurance proof dashboard (1,033 / 237 / 6+ ribbon plus AI feature visibility, ranking tiers, organic growth and UX, and Copilot Share of Authority cards) with replayable animations and an evidence lightbox backed by seven primary-source captures, a two-workflow automation section (11-viewport visual QA and 7-gate content preflight), and the tools stack
+- Home: hero (SEO (GEO) Specialist), Dream Assurance proof dashboard (1,033 / 237 / 6+ ribbon plus AI feature visibility, ranking tiers, organic growth and UX, and Copilot Share of Authority cards) with replayable animations and an evidence lightbox backed by seven primary-source captures, a three-workflow automation section (Dream Assurance site audit, 11-viewport visual QA, and 7-gate content preflight), and the tools stack
 - Case studies: single in-depth Dream Assurance case study on the September 2026 spam-update recovery (237 updated URLs, automated QA, November 2026 Core Update results), plus earlier client wins from First Page and iPrice Group
 - Landing page gallery at top-level /landing-pages/: four Dream Assurance builds (agency trust page, resource template, commercial hub, long-form guide) with intent-specific accent variants; the old /work/landing-pages/ URL redirects client-side to the new hub
 - Method page
@@ -26,7 +26,7 @@ Pages publishes `/docs` on `main`.
 
 ## QA
 
-`review/` holds the 115-check Playwright gate results, the 13-check About split-wipe interaction suite, the 66-check landing gallery suite (including a no-3xx internal link audit), and screenshots (proof animations and evidence lightbox, two-workflow tabs, spam-recovery case study, earlier client wins, responsive 390-2560, forbidden-string and dash scans), plus the live-site validation set (`live-*`).
+`review/` holds the 115-check Playwright gate results, the 13-check About split-wipe interaction suite, the 66-check landing gallery suite (including a no-3xx internal link audit), the 17-check Site audit workflow suite, and screenshots (proof animations and evidence lightbox, three-workflow tabs, spam-recovery case study, earlier client wins, responsive 390-2560, forbidden-string and dash scans), plus the live-site validation set (`live-*`).
 
 ## Live
 

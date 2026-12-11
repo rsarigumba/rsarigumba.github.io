@@ -448,3 +448,125 @@ body.is-mobile-preview .pf-canvas { height: 310px; }
     text-align: left;
   }
 }
+
+/* Site audit workflow (Dream Assurance) */
+.au-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.au-sheet {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(229, 169, 60, 0.38);
+  border-radius: 14px;
+  background: #0d0f13;
+}
+
+.au-sheet__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #171a20;
+  border-bottom: 1px solid var(--dark-line);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--dark-stone);
+}
+
+.au-sheet__count {
+  color: var(--amber);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.au-table-wrap {
+  overflow-x: auto;
+}
+
+.au-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.au-table th,
+.au-table td {
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.au-table th {
+  font-size: 8.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dark-muted);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.au-table td {
+  color: var(--dark-muted);
+}
+
+.au-row__check {
+  color: var(--dark-text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.au-row__status {
+  white-space: nowrap;
+}
+
+.au-row.is-checking .au-row__status {
+  color: var(--amber);
+}
+
+.au-row.is-verified .au-row__status {
+  color: var(--positive-bright);
+  font-weight: 600;
+}
+
+.au-sheet__foot {
+  padding: 9px 12px;
+  border-top: 1px solid var(--dark-line);
+  background: rgba(255, 255, 255, 0.02);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--dark-muted);
+}
+
+@media (max-width: 1024px) {
+  .wf-tabs {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .au-table th:nth-child(2),
+  .au-table td:nth-child(2) {
+    display: none;
+  }
+
+  .au-table th,
+  .au-table td {
+    padding: 7px 8px;
+  }
+
+  .au-sheet__head {
+    font-size: 9px;
+  }
+
+  .au-sheet__count {
+    font-size: 8px;
+  }
+}

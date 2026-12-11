@@ -5,6 +5,7 @@ import { WORKFLOWS } from "../data/dashboard";
 
 const VIEWPORT_MS = 760;
 const GATE_MS = 540;
+const AUDIT_ROW_MS = 520;
 
 function makeViewportState() {
   const stages = WORKFLOWS.viewport.stages;
@@ -36,6 +37,19 @@ function makePreflightState() {
   };
 }
 
+function makeAuditState() {
+  return {
+    rows: WORKFLOWS.audit.rows.map(() => "queued"),
+    badge: "READY",
+    pass: false,
+    scan: 0,
+    stepStates: WORKFLOWS.audit.steps.map(() => "idle"),
+    status: "Ready · click Run workflow to inspect",
+    logs: [],
+    running: false,
+  };
+}
+
 function stepNext(states, idx) {
   return states.map((value, index) => {
     if (index < idx) return "done";
@@ -50,6 +64,7 @@ export default function WorkflowsSection() {
   const [reduced, setReduced] = useState(false);
   const [vp, setVp] = useState(makeViewportState);
   const [pf, setPf] = useState(makePreflightState);
+  const [au, setAu] = useState(makeAuditState);
   const timers = useRef([]);
 
   const clearTimers = useCallback(() => {
@@ -120,6 +135,65 @@ export default function WorkflowsSection() {
       return clearTimers;
     }
 
+    if (tab === "audit") {
+      setAu(makeAuditState());
+      if (reduced) {
+        setAu({
+          ...makeAuditState(),
+          rows: wf.rows.map(() => "verified"),
+          badge: "AUDIT COMPLETE",
+          pass: true,
+          stepStates: wf.steps.map(() => "done"),
+          status: "Done · workbook ready for review",
+          logs: [...wf.logs],
+        });
+        return clearTimers;
+      }
+      setAu((state) => ({ ...state, running: true, status: "Running automated checks..." }));
+      const rowStepMs = AUDIT_ROW_MS;
+      wf.rows.forEach((_, idx) => {
+        timers.current.push(setTimeout(() => {
+          setAu((state) => ({
+            ...state,
+            rows: state.rows.map((value, index) => (index === idx ? "checking" : value)),
+            badge: "AUDITING...",
+            pass: false,
+            scan: state.scan + 1,
+          }));
+        }, idx * rowStepMs));
+        timers.current.push(setTimeout(() => {
+          setAu((state) => ({
+            ...state,
+            rows: state.rows.map((value, index) => (index === idx ? "verified" : value)),
+            badge: idx === wf.rows.length - 1 ? "AUDIT COMPLETE" : "AUDITING...",
+            pass: idx === wf.rows.length - 1,
+          }));
+        }, idx * rowStepMs + 340));
+      });
+      const auditLogMs = Math.floor((wf.rows.length * rowStepMs) / wf.steps.length);
+      wf.steps.forEach((_, idx) => {
+        timers.current.push(setTimeout(() => {
+          setAu((state) => ({
+            ...state,
+            stepStates: stepNext(state.stepStates, idx),
+            logs: wf.logs[idx] ? [...state.logs, wf.logs[idx]] : state.logs,
+          }));
+        }, idx * auditLogMs));
+      });
+      timers.current.push(setTimeout(() => {
+        setAu((state) => ({
+          ...state,
+          rows: state.rows.map(() => "verified"),
+          badge: "AUDIT COMPLETE",
+          pass: true,
+          stepStates: state.stepStates.map(() => "done"),
+          status: "Done · workbook ready for review",
+          running: false,
+        }));
+      }, wf.rows.length * rowStepMs + 220));
+      return clearTimers;
+    }
+
     setPf(makePreflightState());
     if (reduced) {
       setPf({
@@ -178,7 +252,7 @@ export default function WorkflowsSection() {
   }, [tab, runToken, reduced, clearTimers]);
 
   const wf = WORKFLOWS[tab];
-  const demo = tab === "viewport" ? vp : pf;
+  const demo = tab === "viewport" ? vp : tab === "preflight" ? pf : au;
 
   const selectViewport = (idx) => {
     clearTimers();
@@ -217,7 +291,7 @@ export default function WorkflowsSection() {
 
         <div className="workflows__intro-row">
           <p className="workflows__sub">
-            I automate the repetitive parts of SEO, GEO, and front-end QA so I can spend more time on strategy: verifying sources, prioritizing fixes, and reviewing every page before it goes live. Here are two live workflows I built and ran for Dream Assurance.
+            I automate the repetitive parts of SEO, GEO, and front-end QA so I can spend more time on strategy: verifying sources, prioritizing fixes, and reviewing every page before it goes live. Here are three live workflows I built and ran for Dream Assurance.
           </p>
           <div className="human-pill">
             <span className="human-pill__dot" />
@@ -226,7 +300,7 @@ export default function WorkflowsSection() {
         </div>
 
         <div className="wf-selector-head">
-          <span>Two live workflows</span>
+          <span>Three live workflows</span>
           <span>Pick one to see how it runs</span>
         </div>
 
@@ -322,6 +396,41 @@ export default function WorkflowsSection() {
                           <div className="vp-pill-btn__sub">{stage.label}</div>
                         </button>
                       ))}
+                    </div>
+                  </div>
+                ) : tab === "audit" ? (
+                  <div className="au-demo">
+                    <div className="vp-demo__bar">
+                      <span className="vp-demo__readout">
+                        <span className={`vp-demo__dot${au.pass ? " is-pass" : ""}`} />
+                        <span>Dream Assurance · technical audit workbook</span>
+                      </span>
+                      <span className={`vp-demo__badge${au.pass ? " is-pass" : ""}`}>{au.badge}</span>
+                    </div>
+                    <div className="au-sheet">
+                      <div className="au-sheet__head">
+                        <span>Technical audit workbook · Overview</span>
+                        <span className="au-sheet__count">237 URLs · 36 states</span>
+                      </div>
+                      <div className="au-table-wrap">
+                        <table className="au-table" aria-label="Dream Assurance technical audit checks">
+                          <thead>
+                            <tr><th>Check</th><th>Scope</th><th>Evidence</th><th>Status</th></tr>
+                          </thead>
+                          <tbody>
+                            {WORKFLOWS.audit.rows.map((row, idx) => (
+                              <tr className={`au-row${au.rows[idx] === "checking" ? " is-checking" : ""}${au.rows[idx] === "verified" ? " is-verified" : ""}`} key={row.check}>
+                                <td className="au-row__check">{row.check}</td>
+                                <td>{row.scope}</td>
+                                <td>{row.evidence}</td>
+                                <td className="au-row__status">{au.rows[idx] === "verified" ? "Verified" : au.rows[idx] === "checking" ? "Auditing" : "Queued"}</td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                      <div className="au-sheet__foot">CWV 73 → 86/100 · CLS 0.085 → 0.013 · 0 JS errors</div>
+                      <div key={`scan-${au.scan}`} className={au.scan ? "vp-scanline is-scanning" : "vp-scanline"} />
                     </div>
                   </div>
                 ) : (

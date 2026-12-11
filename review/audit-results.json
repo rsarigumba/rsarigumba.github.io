@@ -1,0 +1,87 @@
+[
+  {
+    "name": "[1440] three workflow tabs",
+    "pass": true,
+    "detail": "11-Viewport Visual QA | Content Preflight | Site audit"
+  },
+  {
+    "name": "[1440] audit completes (reduced)",
+    "pass": true,
+    "detail": "{\"rows\":6,\"verified\":6,\"badge\":\"AUDIT COMPLETE\",\"status\":\"Done · workbook ready for review\",\"logs\":4,\"overflow\":false,\"tableScrolls\":false,\"head\":\"THREE LIVE WORKFLOWS\\nPICK ONE TO SEE HOW IT RUNS\"}"
+  },
+  {
+    "name": "[1440] no page overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] says Three live workflows",
+    "pass": true,
+    "detail": "THREE LIVE WORKFLOWS PICK ONE TO SEE HOW IT RUNS"
+  },
+  {
+    "name": "[1440] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] three workflow tabs",
+    "pass": true,
+    "detail": "11-Viewport Visual QA | Content Preflight | Site audit"
+  },
+  {
+    "name": "[390] audit completes (reduced)",
+    "pass": true,
+    "detail": "{\"rows\":6,\"verified\":6,\"badge\":\"AUDIT COMPLETE\",\"status\":\"Done · workbook ready for review\",\"logs\":4,\"overflow\":false,\"tableScrolls\":false,\"head\":\"THREE LIVE WORKFLOWS\\nPICK ONE TO SEE HOW IT RUNS\"}"
+  },
+  {
+    "name": "[390] no page overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] says Three live workflows",
+    "pass": true,
+    "detail": "THREE LIVE WORKFLOWS PICK ONE TO SEE HOW IT RUNS"
+  },
+  {
+    "name": "[390] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] three workflow tabs",
+    "pass": true,
+    "detail": "11-Viewport Visual QA | Content Preflight | Site audit"
+  },
+  {
+    "name": "[768] audit completes (reduced)",
+    "pass": true,
+    "detail": "{\"rows\":6,\"verified\":6,\"badge\":\"AUDIT COMPLETE\",\"status\":\"Done · workbook ready for review\",\"logs\":4,\"overflow\":false,\"tableScrolls\":false,\"head\":\"THREE LIVE WORKFLOWS\\nPICK ONE TO SEE HOW IT RUNS\"}"
+  },
+  {
+    "name": "[768] no page overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] says Three live workflows",
+    "pass": true,
+    "detail": "THREE LIVE WORKFLOWS PICK ONE TO SEE HOW IT RUNS"
+  },
+  {
+    "name": "[768] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[motion] audit animates row checks",
+    "pass": true,
+    "detail": "{\"auditing\":1,\"verified\":4,\"badge\":\"AUDITING...\",\"logs\":3}"
+  },
+  {
+    "name": "[motion] audit run completes",
+    "pass": true,
+    "detail": "{\"verified\":6,\"badge\":\"AUDIT COMPLETE\",\"status\":\"Done · workbook ready for review\",\"logs\":4}"
+  }
+]
