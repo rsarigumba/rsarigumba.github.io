@@ -77,7 +77,7 @@
   {
     "name": "[motion] audit animates row checks",
     "pass": true,
-    "detail": "{\"auditing\":1,\"verified\":4,\"badge\":\"AUDITING...\",\"logs\":4}"
+    "detail": "{\"auditing\":1,\"verified\":4,\"badge\":\"AUDITING...\",\"logs\":3}"
   },
   {
     "name": "[motion] audit run completes",

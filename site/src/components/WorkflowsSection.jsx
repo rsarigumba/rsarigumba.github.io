@@ -414,7 +414,7 @@ export default function WorkflowsSection() {
                     <div className="au-sheet">
                       <div className="au-sheet__head">
                         <span>Technical audit workbook · Overview</span>
-                        <span className="au-sheet__count">237 URLs · 36 states</span>
+                        <span className="au-sheet__count">237 URLs · sitewide</span>
                       </div>
                       <div className="au-table-wrap">
                         <table className="au-table" aria-label="Dream Assurance technical audit checks">
