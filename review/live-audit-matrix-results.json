@@ -1,0 +1,1257 @@
+[
+  {
+    "name": "asset summary.webp 200 webp",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "asset 4xx-errors.webp 200 webp",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "asset titles-meta.webp 200 webp",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "asset headings.webp 200 webp",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "asset pagespeed.webp 200 webp",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "asset crawl-tools.webp 200 webp",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "asset public XLSX 200 spreadsheet",
+    "pass": true,
+    "detail": "200 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "[320] no page overflow",
+    "pass": true,
+    "detail": "320/320"
+  },
+  {
+    "name": "[320] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[320] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[320] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[615,703,792]"
+  },
+  {
+    "name": "[320] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[320] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[320] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[320] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[320] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[320] filmstrip horizontal scroll",
+    "pass": true,
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":196}"
+  },
+  {
+    "name": "[320] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[320] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[320] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[320] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[320] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[320] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[360] no page overflow",
+    "pass": true,
+    "detail": "360/360"
+  },
+  {
+    "name": "[360] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[360] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[360] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[546,634,723]"
+  },
+  {
+    "name": "[360] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[360] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[360] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[360] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[360] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[360] filmstrip horizontal scroll",
+    "pass": true,
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":236}"
+  },
+  {
+    "name": "[360] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[360] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[360] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[360] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[360] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[360] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[375] no page overflow",
+    "pass": true,
+    "detail": "375/375"
+  },
+  {
+    "name": "[375] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[375] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[375] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[546,634,722]"
+  },
+  {
+    "name": "[375] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[375] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[375] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[375] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[375] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[375] filmstrip horizontal scroll",
+    "pass": true,
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":251}"
+  },
+  {
+    "name": "[375] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[375] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[375] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[375] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[375] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[375] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] no page overflow",
+    "pass": true,
+    "detail": "390/390"
+  },
+  {
+    "name": "[390] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[390] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[546,634,723]"
+  },
+  {
+    "name": "[390] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[390] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[390] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[390] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[390] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[390] filmstrip horizontal scroll",
+    "pass": true,
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":266}"
+  },
+  {
+    "name": "[390] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[390] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[390] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[390] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[414] no page overflow",
+    "pass": true,
+    "detail": "414/414"
+  },
+  {
+    "name": "[414] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[414] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[414] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[502,590,679]"
+  },
+  {
+    "name": "[414] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[414] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[414] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[414] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[414] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[414] filmstrip horizontal scroll",
+    "pass": true,
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":290}"
+  },
+  {
+    "name": "[414] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[414] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[414] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[414] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[414] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[414] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[430] no page overflow",
+    "pass": true,
+    "detail": "430/430"
+  },
+  {
+    "name": "[430] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[430] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[430] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[504,592,680]"
+  },
+  {
+    "name": "[430] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[430] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[430] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[430] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[430] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[430] filmstrip horizontal scroll",
+    "pass": true,
+    "detail": "{\"d\":\"flex\",\"o\":\"auto\",\"sw\":707,\"cw\":306}"
+  },
+  {
+    "name": "[430] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[430] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[430] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[430] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[430] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[430] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] no page overflow",
+    "pass": true,
+    "detail": "768/768"
+  },
+  {
+    "name": "[768] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[768] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[448,536,625]"
+  },
+  {
+    "name": "[768] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[768] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[768] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[768] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[768] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[768] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":607,\"cw\":607}"
+  },
+  {
+    "name": "[768] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[768] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[768] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[768] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[834] no page overflow",
+    "pass": true,
+    "detail": "834/834"
+  },
+  {
+    "name": "[834] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[834] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[834] tabs stack on narrow width",
+    "pass": true,
+    "detail": "[452,540,629]"
+  },
+  {
+    "name": "[834] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[834] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[834] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[834] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[834] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[834] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":667,\"cw\":667}"
+  },
+  {
+    "name": "[834] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[834] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[834] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[834] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[834] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[834] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] no page overflow",
+    "pass": true,
+    "detail": "1024/1024"
+  },
+  {
+    "name": "[1024] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[1024] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] 3 tabs in one desktop row",
+    "pass": true,
+    "detail": "[[463,41],[463,359],[463,677]]"
+  },
+  {
+    "name": "[1024] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1024] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[1024] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1024] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[1024] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[1024] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":842,\"cw\":842}"
+  },
+  {
+    "name": "[1024] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[1024] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[1024] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[1024] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1024] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1280] no page overflow",
+    "pass": true,
+    "detail": "1280/1280"
+  },
+  {
+    "name": "[1280] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[1280] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1280] 3 tabs in one desktop row",
+    "pass": true,
+    "detail": "[[412,48],[412,447],[412,845]]"
+  },
+  {
+    "name": "[1280] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1280] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[1280] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1280] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[1280] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[1280] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":531,\"cw\":531}"
+  },
+  {
+    "name": "[1280] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[1280] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[1280] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1280] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[1280] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1280] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] no page overflow",
+    "pass": true,
+    "detail": "1440/1440"
+  },
+  {
+    "name": "[1440] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[1440] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] 3 tabs in one desktop row",
+    "pass": true,
+    "detail": "[[412,88],[412,513],[412,939]]"
+  },
+  {
+    "name": "[1440] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1440] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[1440] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1440] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[1440] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[1440] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":575,\"cw\":575}"
+  },
+  {
+    "name": "[1440] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[1440] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[1440] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[1440] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] no page overflow",
+    "pass": true,
+    "detail": "1920/1920"
+  },
+  {
+    "name": "[1920] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[1920] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] 3 tabs in one desktop row",
+    "pass": true,
+    "detail": "[[412,328],[412,753],[412,1179]]"
+  },
+  {
+    "name": "[1920] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1920] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[1920] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[1920] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[1920] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[1920] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":575,\"cw\":575}"
+  },
+  {
+    "name": "[1920] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[1920] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[1920] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[1920] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1920] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] no page overflow",
+    "pass": true,
+    "detail": "2560/2560"
+  },
+  {
+    "name": "[2560] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[2560] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] 3 tabs in one desktop row",
+    "pass": true,
+    "detail": "[[412,648],[412,1073],[412,1499]]"
+  },
+  {
+    "name": "[2560] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[2560] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[2560] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[2560] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[2560] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[2560] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":575,\"cw\":575}"
+  },
+  {
+    "name": "[2560] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[2560] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[2560] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[2560] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[2560] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[3440] no page overflow",
+    "pass": true,
+    "detail": "3440/3440"
+  },
+  {
+    "name": "[3440] 3 tabs exact labels",
+    "pass": true,
+    "detail": "[[\"Technical Site Audit\",\"Screaming Frog + Python · Oct 2026\"],[\"Content Preflight QA\",\"7-gate SEO & schema check\"],[\"11-Viewport Visual QA\",\"Playwright · 320px to 2560px\"]]"
+  },
+  {
+    "name": "[3440] audit tab active by default",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[3440] 3 tabs in one desktop row",
+    "pass": true,
+    "detail": "[[412,1088],[412,1513],[412,1939]]"
+  },
+  {
+    "name": "[3440] audit scope exact",
+    "pass": true,
+    "detail": "832 CRAWLED URLS · 434 LIVE PAGES · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[3440] audit headline exact",
+    "pass": true,
+    "detail": "Audit the whole site, not just the pages you plan to update"
+  },
+  {
+    "name": "[3440] window foot exact",
+    "pass": true,
+    "detail": "REAL AUDIT OUTPUT | 832 CRAWLED URLS · 25 SEO ISSUE TYPES"
+  },
+  {
+    "name": "[3440] audit stats 4 exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[3440] filmstrip 6 slides",
+    "pass": true,
+    "detail": "6"
+  },
+  {
+    "name": "[3440] filmstrip fits without page scroll",
+    "pass": true,
+    "detail": "{\"sw\":575,\"cw\":575}"
+  },
+  {
+    "name": "[3440] download control exact",
+    "pass": true,
+    "detail": "[\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"Download the sanitized Dream Assurance technical audit workbook\",\"Download sample audit (XLSX)\",\"Sanitized · 39 sheets · 25 issue tabs\"]"
+  },
+  {
+    "name": "[3440] frame matches active film",
+    "pass": true,
+    "detail": "/audit/crawl-tools.webp / active /audit/crawl-tools.webp"
+  },
+  {
+    "name": "[3440] zero banned terms in workflow copy",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[3440] viewport stats exact, no CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[3440] preflight no 36-state wording",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[3440] no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] run: demo starts on load",
+    "pass": true,
+    "detail": "{\"status\":\"Running audit checks...\",\"badge\":\"RUNNING\",\"run\":\"Running\",\"stepDone\":0}"
+  },
+  {
+    "name": "[390] run: running state",
+    "pass": true,
+    "detail": "{\"status\":\"Running audit checks...\",\"badge\":\"RUNNING\",\"run\":\"Running\",\"disabled\":true}"
+  },
+  {
+    "name": "[390] run: done state",
+    "pass": true,
+    "detail": "{\"status\":\"Done · workbook ready to download\",\"badge\":\"AUDIT COMPLETE\",\"run\":\"Run again\"}"
+  },
+  {
+    "name": "[390] run: 4 steps done",
+    "pass": true,
+    "detail": "4"
+  },
+  {
+    "name": "[390] run: all 4 logs",
+    "pass": true,
+    "detail": "[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"]"
+  },
+  {
+    "name": "[390] run: final slide 6/6",
+    "pass": true,
+    "detail": "6 / 6 Screaming Frog & Semrush"
+  },
+  {
+    "name": "[390] arrow advances and pauses",
+    "pass": true,
+    "detail": "{\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"count\":\"1 / 6\",\"src\":\"/audit/summary.webp\"}"
+  },
+  {
+    "name": "[390] lightbox opens",
+    "pass": true,
+    "detail": "{\"open\":true,\"img\":\"/audit/summary.webp\",\"fits\":true,\"lock\":\"hidden\"}"
+  },
+  {
+    "name": "[390] lightbox closes on Escape",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] interaction no runtime errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] run: demo starts on load",
+    "pass": true,
+    "detail": "{\"status\":\"Running audit checks...\",\"badge\":\"RUNNING\",\"run\":\"Running\",\"stepDone\":0}"
+  },
+  {
+    "name": "[1440] run: running state",
+    "pass": true,
+    "detail": "{\"status\":\"Running audit checks...\",\"badge\":\"RUNNING\",\"run\":\"Running\",\"disabled\":true}"
+  },
+  {
+    "name": "[1440] run: done state",
+    "pass": true,
+    "detail": "{\"status\":\"Done · workbook ready to download\",\"badge\":\"AUDIT COMPLETE\",\"run\":\"Run again\"}"
+  },
+  {
+    "name": "[1440] run: 4 steps done",
+    "pass": true,
+    "detail": "4"
+  },
+  {
+    "name": "[1440] run: all 4 logs",
+    "pass": true,
+    "detail": "[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"]"
+  },
+  {
+    "name": "[1440] run: final slide 6/6",
+    "pass": true,
+    "detail": "6 / 6 Screaming Frog & Semrush"
+  },
+  {
+    "name": "[1440] arrow advances and pauses",
+    "pass": true,
+    "detail": "{\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"count\":\"1 / 6\",\"src\":\"/audit/summary.webp\"}"
+  },
+  {
+    "name": "[1440] lightbox opens",
+    "pass": true,
+    "detail": "{\"open\":true,\"img\":\"/audit/summary.webp\",\"fits\":true,\"lock\":\"hidden\"}"
+  },
+  {
+    "name": "[1440] lightbox closes on Escape",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[1440] interaction no runtime errors",
+    "pass": true,
+    "detail": ""
+  }
+]

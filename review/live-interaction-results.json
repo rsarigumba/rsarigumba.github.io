@@ -1,0 +1,212 @@
+[
+  {
+    "name": "[320] menu button >= 44px tap target",
+    "pass": true,
+    "detail": "{\"w\":62,\"h\":44}"
+  },
+  {
+    "name": "[320] mobile menu opens",
+    "pass": true,
+    "detail": "{\"open\":true,\"visibleLinks\":4}"
+  },
+  {
+    "name": "[320] mobile menu closes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[320] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[320] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[390] menu button >= 44px tap target",
+    "pass": true,
+    "detail": "{\"w\":62,\"h\":44}"
+  },
+  {
+    "name": "[390] mobile menu opens",
+    "pass": true,
+    "detail": "{\"open\":true,\"visibleLinks\":4}"
+  },
+  {
+    "name": "[390] mobile menu closes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[390] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[390] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[768] menu button >= 44px tap target",
+    "pass": true,
+    "detail": "{\"w\":62,\"h\":44}"
+  },
+  {
+    "name": "[768] mobile menu opens",
+    "pass": true,
+    "detail": "{\"open\":true,\"visibleLinks\":4}"
+  },
+  {
+    "name": "[768] mobile menu closes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[768] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[768] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[1024] desktop nav visible",
+    "pass": true,
+    "detail": "{\"menuVisible\":false,\"linksVisible\":true,\"menuSize\":{\"w\":0,\"h\":0},\"ctaH\":44}"
+  },
+  {
+    "name": "[1024] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[1024] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[1440] desktop nav visible",
+    "pass": true,
+    "detail": "{\"menuVisible\":false,\"linksVisible\":true,\"menuSize\":{\"w\":0,\"h\":0},\"ctaH\":44}"
+  },
+  {
+    "name": "[1440] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[1440] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[1920] desktop nav visible",
+    "pass": true,
+    "detail": "{\"menuVisible\":false,\"linksVisible\":true,\"menuSize\":{\"w\":0,\"h\":0},\"ctaH\":44}"
+  },
+  {
+    "name": "[1920] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[1920] content stays within container",
+    "pass": true,
+    "detail": "{\"widths\":[1360,1360,1360,1360],\"navW\":654}"
+  },
+  {
+    "name": "[1920] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[2560] desktop nav visible",
+    "pass": true,
+    "detail": "{\"menuVisible\":false,\"linksVisible\":true,\"menuSize\":{\"w\":0,\"h\":0},\"ctaH\":44}"
+  },
+  {
+    "name": "[2560] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[2560] content stays within container",
+    "pass": true,
+    "detail": "{\"widths\":[1360,1360,1360,1360],\"navW\":654}"
+  },
+  {
+    "name": "[2560] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[3440] desktop nav visible",
+    "pass": true,
+    "detail": "{\"menuVisible\":false,\"linksVisible\":true,\"menuSize\":{\"w\":0,\"h\":0},\"ctaH\":44}"
+  },
+  {
+    "name": "[3440] nav CTA tap target",
+    "pass": true,
+    "detail": "44px"
+  },
+  {
+    "name": "[3440] content stays within container",
+    "pass": true,
+    "detail": "{\"widths\":[1360,1360,1360,1360],\"navW\":654}"
+  },
+  {
+    "name": "[3440] home headings legible",
+    "pass": true,
+    "detail": "[]"
+  },
+  {
+    "name": "[390] hub Branding filter",
+    "pass": true,
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-about/\"],\"overflow\":false}"
+  },
+  {
+    "name": "[390] hub Lead magnet filter",
+    "pass": true,
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-builders-risk-guide/\"],\"overflow\":false}"
+  },
+  {
+    "name": "[390] hub Service hub filter",
+    "pass": true,
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-business-insurance/\"],\"overflow\":false}"
+  },
+  {
+    "name": "[390] hub Blog template filter",
+    "pass": true,
+    "detail": "{\"visible\":[\"/landing-pages/dream-assurance-bpp-guide/\"],\"overflow\":false}"
+  },
+  {
+    "name": "[390] proof modal fits viewport",
+    "pass": true,
+    "detail": "{\"open\":true,\"fits\":true,\"overflow\":false}"
+  },
+  {
+    "name": "[390] preflight workflow runs",
+    "pass": true,
+    "detail": "{\"pass\":7,\"overflow\":false,\"tabActive\":\"Content Preflight QA\"}"
+  },
+  {
+    "name": "[390] legacy hub redirect",
+    "pass": true,
+    "detail": "https://rsarigumba.github.io/landing-pages/"
+  },
+  {
+    "name": "[320] about wipe fits",
+    "pass": true,
+    "detail": "{\"fits\":true,\"overflow\":false}"
+  },
+  {
+    "name": "[2560] about wipe fits",
+    "pass": true,
+    "detail": "{\"fits\":true,\"overflow\":false}"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "name": "[home] 200",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[copy] intro exact",
+    "pass": true,
+    "detail": "I automate the repetitive parts of technical SEO, content QA, and responsive testing so I can spend more time on strategy: verifying sources, prioritizing what moves the needle, and reviewing pages before they go live. Here are three real workflows I built and ran at Dream Assurance."
+  },
+  {
+    "name": "[copy] pill exact",
+    "pass": true,
+    "detail": "HUMAN-REVIEWED BEFORE ANYTHING SHIPS"
+  },
+  {
+    "name": "[copy] selector exact",
+    "pass": true,
+    "detail": "THREE REAL WORKFLOWS PICK ONE TO SEE HOW IT RUNS"
+  },
+  {
+    "name": "[copy] tabs exact",
+    "pass": true,
+    "detail": "[{\"kicker\":\"Technical Site Audit\",\"sub\":\"Screaming Frog + Python · Oct 2026\",\"active\":true},{\"kicker\":\"Content Preflight QA\",\"sub\":\"7-gate SEO & schema check\",\"active\":false},{\"kicker\":\"11-Viewport Visual QA\",\"sub\":\"Playwright · 320px to 2560px\",\"active\":false}]"
+  },
+  {
+    "name": "[copy] audit scope/headline/why exact",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[copy] audit steps exact",
+    "pass": true,
+    "detail": "[[\"Crawl the full site\",\"Run a sitewide Screaming Frog crawl and group all 832 HTML URLs by template, page type, and HTTP status.\"],[\"Flag broken links & indexing issues\",\"Isolate 404/410 errors, redirect chains, canonical conflicts, and accidental noindex tags directly from crawl data.\"],[\"Check on-page SEO & page speed\",\"Audit missing or long title tags, missing meta descriptions, H1 structure, image alt text, and PageSpeed/Core Web Vitals scores.\"],[\"Prioritize fixes by impact\",\"Score every issue by traffic impact and effort, then export a client-ready Excel workbook with raw URL tabs for developers and editors.\"]]"
+  },
+  {
+    "name": "[copy] manual exact",
+    "pass": true,
+    "detail": "What stays manual: deciding which revenue-driving fixes go first, approving copy and URL structure changes, and walking stakeholders through the roadmap."
+  },
+  {
+    "name": "[copy] window/readout/hint/footer exact",
+    "pass": true,
+    "detail": "\"REAL AUDIT OUTPUT\\n832 CRAWLED URLS · 25 SEO ISSUE TYPES\""
+  },
+  {
+    "name": "[copy] 4-stat strip exact",
+    "pass": true,
+    "detail": "[[\"341\",\"Broken URLs (4xx) · 59 linked internally\"],[\"102\",\"Missing meta descriptions\"],[\"71\",\"Pages missing an H1\"],[\"63.3\",\"Avg. PageSpeed score / 100\"]]"
+  },
+  {
+    "name": "[copy] download control exact",
+    "pass": true,
+    "detail": "{\"href\":\"/audit/downloads/dream-assurance-technical-audit-2026-10-25-public.xlsx\",\"aria\":\"Download the sanitized Dream Assurance technical audit workbook\",\"label\":\"Download sample audit (XLSX)\",\"helper\":\"Sanitized · 39 sheets · 25 issue tabs\"}"
+  },
+  {
+    "name": "[audit] old generic table removed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[layout] 3 tabs in one row at 1440",
+    "pass": true,
+    "detail": "413.328px 413.328px 413.344px"
+  },
+  {
+    "name": "[layout] no overflow at 1440",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[run] completes with exact state",
+    "pass": true,
+    "detail": "{\"badge\":\"AUDIT COMPLETE\",\"status\":\"Done · workbook ready to download\",\"logs\":[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"],\"done\":4,\"active\":0,\"counter\":\"6 / 6\",\"imgSrc\":\"/audit/crawl-tools.webp\",\"imgLoaded\":true,\"runLabel\":\"Run again\"}"
+  },
+  {
+    "name": "[run] logs exact",
+    "pass": true,
+    "detail": "[\"crawl complete · 832 HTML URLs · 434 live pages\",\"341 broken URLs (4xx) flagged · 59 linked internally\",\"102 missing meta descriptions · 71 pages missing an H1\",\"25 SEO issue types prioritized · Excel workbook ready\"]"
+  },
+  {
+    "name": "[run] primary button becomes Run again",
+    "pass": true,
+    "detail": "Run again"
+  },
+  {
+    "name": "[slides] 1 exact",
+    "pass": true,
+    "detail": "{\"title\":\"Audit overview\",\"caption\":\"Executive summary · 832 HTML URLs · 434 live pages\",\"count\":\"1 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+  },
+  {
+    "name": "[slides] 2 exact",
+    "pass": true,
+    "detail": "{\"title\":\"Broken links (4xx)\",\"caption\":\"Internal 4xx tab · 341 broken URLs · 59 linked internally\",\"count\":\"2 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+  },
+  {
+    "name": "[slides] 3 exact",
+    "pass": true,
+    "detail": "{\"title\":\"Titles & meta descriptions\",\"caption\":\"On-page tabs · 102 missing descriptions · 66 long titles\",\"count\":\"3 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+  },
+  {
+    "name": "[slides] 4 exact",
+    "pass": true,
+    "detail": "{\"title\":\"H1 heading structure\",\"caption\":\"Heading tabs · 71 missing H1s · 14 duplicate/multiple H1s\",\"count\":\"4 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+  },
+  {
+    "name": "[slides] 5 exact",
+    "pass": true,
+    "detail": "{\"title\":\"PageSpeed & Core Web Vitals\",\"caption\":\"CWV tab · 409 tested pages · 63.3/100 avg score\",\"count\":\"5 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+  },
+  {
+    "name": "[slides] 6 exact",
+    "pass": true,
+    "detail": "{\"title\":\"Screaming Frog & Semrush\",\"caption\":\"Crawl & visibility context · Oct 2026\",\"count\":\"6 / 6\",\"badge\":\"PAUSED\",\"status\":\"Paused · inspect evidence or run again\",\"loaded\":true}"
+  },
+  {
+    "name": "[evidence] arrow advances",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[evidence] keyboard advances",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[evidence] lightbox opens",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[evidence] lightbox closes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[download] sanitized xlsx 200",
+    "pass": true,
+    "detail": "200 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "[viewport] responsive stats replace CWV",
+    "pass": true,
+    "detail": "[[\"11\",\"breakpoints checked\"],[\"0px\",\"horizontal overflow\"],[\"44px\",\"minimum touch targets\"],[\"3\",\"responsive checks\"]]"
+  },
+  {
+    "name": "[viewport] no CWV/CLS copy or stats",
+    "pass": true,
+    "detail": "RESPONSIVE QA WORKFLOW"
+  },
+  {
+    "name": "[preflight] tab + no 36-state framing",
+    "pass": true,
+    "detail": "Content Preflight QA"
+  },
+  {
+    "name": "[audit] no vague terms or 36-state framing",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[audit] no em/en dashes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[qa] no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "[320] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"280px\",\"film\":\"auto\"}"
+  },
+  {
+    "name": "[390] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"350px\",\"film\":\"auto\"}"
+  },
+  {
+    "name": "[768] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"706.562px\",\"film\":\"visible\"}"
+  },
+  {
+    "name": "[1024] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"306.031px 306.031px 306.031px\",\"film\":\"visible\"}"
+  },
+  {
+    "name": "[1440] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"413.328px 413.328px 413.344px\",\"film\":\"visible\"}"
+  },
+  {
+    "name": "[1920] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"413.328px 413.328px 413.344px\",\"film\":\"visible\"}"
+  },
+  {
+    "name": "[2560] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"413.328px 413.328px 413.344px\",\"film\":\"visible\"}"
+  },
+  {
+    "name": "[3440] no overflow, 3 tabs one row above 900",
+    "pass": true,
+    "detail": "{\"overflow\":false,\"cols\":\"413.328px 413.328px 413.344px\",\"film\":\"visible\"}"
+  },
+  {
+    "name": "[reduced] final static state",
+    "pass": true,
+    "detail": "{\"badge\":\"AUDIT COMPLETE\",\"done\":4,\"logs\":4,\"count\":\"6 / 6\"}"
+  }
+]
