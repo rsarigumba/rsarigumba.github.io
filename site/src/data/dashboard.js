@@ -258,7 +258,6 @@ export const WORKFLOWS = {
       { thumb: "Titles & meta", title: "Titles & meta descriptions", caption: "On-page tabs · 102 missing descriptions · 66 long titles", src: "/audit/titles-meta.webp", alt: "Titles and meta descriptions issue worksheet" },
       { thumb: "Headings", title: "H1 heading structure", caption: "Heading tabs · 71 missing H1s · 14 duplicate/multiple H1s", src: "/audit/headings.webp", alt: "H1 heading structure issue worksheet" },
       { thumb: "PageSpeed lab", title: "PageSpeed & Performance (Lab)", caption: "Lab metrics · 409 tested pages · 63.3/100 avg score", src: "/audit/pagespeed.webp", alt: "PageSpeed and performance lab worksheet" },
-      { thumb: "Crawl & tools", title: "Screaming Frog & Semrush", caption: "Crawl & visibility context · Oct 2026", src: "/audit/crawl-tools.webp", alt: "Screaming Frog crawl and Semrush visibility context" },
     ],
     stats4: [
       { value: "341", label: "Broken URLs (4xx) · 59 linked internally" },

@@ -474,7 +474,7 @@ body.is-mobile-preview .pf-canvas { height: 310px; }
 .au-arrow:hover { border-color: var(--amber); color: var(--amber); }
 .au-arrow--prev { left: 9px; }
 .au-arrow--next { right: 9px; }
-.au-filmstrip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px; min-width: 0; }
+.au-filmstrip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px; min-width: 0; }
 .au-film { appearance: none; min-width: 0; padding: 5px; border: 1px solid var(--dark-line); border-radius: 9px; background: #15181f; color: var(--dark-muted); text-align: left; cursor: pointer; transition: border-color 0.2s, background 0.2s; }
 .au-film:hover { border-color: var(--dark-line-strong); }
 .au-film.is-active { border-color: var(--amber); background: rgba(229,169,60,0.08); }
