@@ -225,7 +225,7 @@ export const WORKFLOWS = {
   },
 
   audit: {
-    tab: "Site audit",
+    tab: "Technical audit",
     tabSub: "Dream Assurance · Crawl + health",
     eyebrow: "TECHNICAL SEO & SITE HEALTH WORKFLOW",
     client: "Dream Assurance Group",

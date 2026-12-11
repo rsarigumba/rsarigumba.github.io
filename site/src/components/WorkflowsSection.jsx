@@ -6,6 +6,7 @@ import { WORKFLOWS } from "../data/dashboard";
 const VIEWPORT_MS = 760;
 const GATE_MS = 540;
 const AUDIT_ROW_MS = 520;
+const TAB_ORDER = ["audit", "preflight", "viewport"];
 
 function makeViewportState() {
   const stages = WORKFLOWS.viewport.stages;
@@ -59,7 +60,7 @@ function stepNext(states, idx) {
 }
 
 export default function WorkflowsSection() {
-  const [tab, setTab] = useState("viewport");
+  const [tab, setTab] = useState("audit");
   const [runToken, setRunToken] = useState(0);
   const [reduced, setReduced] = useState(false);
   const [vp, setVp] = useState(makeViewportState);
@@ -305,7 +306,9 @@ export default function WorkflowsSection() {
         </div>
 
         <div className="wf-tabs" role="tablist" aria-label="Dream Assurance workflows">
-          {Object.entries(WORKFLOWS).map(([key, item]) => (
+          {TAB_ORDER.map((key) => {
+            const item = WORKFLOWS[key];
+            return (
             <button
               key={key}
               type="button"
@@ -318,7 +321,8 @@ export default function WorkflowsSection() {
               <div className="wf-tab__kicker">{item.tab}</div>
               <div className="wf-tab__sub">{item.tabSub}</div>
             </button>
-          ))}
+            );
+          })}
         </div>
 
         <div className="wf-stage">
