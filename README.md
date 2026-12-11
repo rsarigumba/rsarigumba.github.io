@@ -30,4 +30,4 @@ Pages publishes `/docs` on `main`.
 
 ## Live
 
-Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `010c8e6`. Final device QA passed 165/165 viewport checks (15 devices, 320px to 3440px, every route) and 42/42 interaction checks (mobile menu, hub filters, proof modal, workflow runs, legacy redirect, large-screen containment, heading contrast), alongside the 115-check site suite, 13-check About split-wipe suite, and 66-check landing gallery suite with a no-3xx internal link audit.
+Published at https://rsarigumba.github.io/ (Pages source: `main` / `docs`, HTTPS enforced). Current build: `3ddedeb`. The home workflows section now runs three live Dream Assurance workflows: site audit (237-URL crawl, indexation, redirects, schema parity, CWV, and 11-viewport evidence), 11-viewport visual QA, and 7-gate content preflight. Final QA: 165/165 viewport checks (15 devices, 320px to 3440px, every route), 42/42 interaction checks, 17/17 site audit workflow checks, 115/115 full-site regression checks, 13/13 About split-wipe checks, and 66/66 landing gallery checks including a no-3xx internal link audit.
